@@ -126,11 +126,14 @@ class TestCalculo(unittest.TestCase):
     def test_confronto_empatado_desempata_por_refrigerantes_do_mes(self):
         confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.1", "pilar": "sucos"}]
         v = volumes_iguais({"R1": 100, "R2": 100, "R3": 100})
-        v["R3"]["refrigerantes"] = vol(100, 101)  # mesmo % em Sucos; SV.G2.1 com mais % de Refri
+        # mesmo % em Sucos. SV.G2.1 tem MAIS VOLUME de Refri (150 x 110), mas SV.G1.1 tem MAIS % (110% x 75%):
+        # vale o %
+        v["R1"]["refrigerantes"], v["R2"]["refrigerantes"] = vol(50, 55), vol(50, 55)
+        v["R3"]["refrigerantes"] = vol(200, 150)
         res = self.rodar({"202701": v}, confrontos=confronto)
-        self.assertEqual(res["confrontos"][0]["vencedor"], "SV.G2.1")
+        self.assertEqual(res["confrontos"][0]["vencedor"], "SV.G1.1")
         self.assertEqual(res["confrontos"][0]["criterio"], "refrigerantes")
-        self.assertEqual(self.pessoa(res, "SV.G2.1")["meses"]["202701"]["pontos_confrontos"], 5)
+        self.assertEqual(self.pessoa(res, "SV.G1.1")["meses"]["202701"]["pontos_confrontos"], 5)
 
     def test_confronto_empate_total(self):
         confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.1", "pilar": "sucos"}]
