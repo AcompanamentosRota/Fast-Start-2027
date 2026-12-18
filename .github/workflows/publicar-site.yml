@@ -1,0 +1,42 @@
+# Publica no GitHub Pages: index.html (abre a tela), painel/ (tela de conferência) e api/ (os JSONs).
+# Requer: Settings > Pages > Build and deployment > Source = "GitHub Actions".
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "painel/**", "api/**", ".github/workflows/publicar-site.yml"]
+  workflow_dispatch:
+  workflow_call:   # chamado pelo atualizar-api.yml depois do commit dos dados
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # quando chamado logo após o commit dos dados, pega a versão nova
+      - uses: actions/configure-pages@v5
+      - name: Montar o site
+        run: |
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r painel _site/painel
+          cp -r api _site/api
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
