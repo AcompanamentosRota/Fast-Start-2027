@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fast Start 2027 · Conferência de volumes</title>
+<style>
+:root{
+  --fundo:#F6F7F9; --sup:#FFFFFF; --zebra:#F1F3F6; --txt:#1B1F24; --sec:#5A6270; --borda:#DDE1E6;
+  --acao:#C8000A; --marca:#F40009;
+  --ok:#1E7A3C; --ok-bg:#E7F4EC; --at:#8F5400; --at-bg:#FDF1DC; --er:#B42318; --er-bg:#FDECEA;
+  --mono:ui-monospace,"Cascadia Mono","Cascadia Code",Consolas,"SF Mono",monospace;
+  --sans:"Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fundo);color:var(--txt);font:14px/1.45 var(--sans)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--marca);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- topo ---------- */
+header{position:sticky;top:0;z-index:20;background:var(--sup);border-bottom:1px solid var(--borda)}
+.topo{display:flex;align-items:baseline;gap:16px;padding:14px 28px;max-width:1760px;margin:0 auto}
+.topo h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.01em}
+.topo h1 span{color:var(--sec);font-weight:400}
+.topo .upd{margin-left:auto;color:var(--sec);font-size:13px}
+.topo .upd b{font-family:var(--mono);font-weight:500;color:var(--txt)}
+main{max-width:1760px;margin:0 auto;padding:18px 28px 8px}
+
+/* ---------- controles ---------- */
+.sub{display:flex;gap:2px;border:1px solid var(--borda);border-radius:8px;background:var(--sup);padding:3px;width:max-content;margin-bottom:14px}
+.sub button{border:0;background:none;padding:6px 14px;border-radius:6px;cursor:pointer;color:var(--sec);font-weight:600;border-bottom:2px solid transparent}
+.sub button:hover{color:var(--txt)}
+.sub button[aria-selected="true"]{background:var(--txt);color:#fff}
+.ctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:10px}
+.ctrl label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--sec);font-weight:600}
+.ctrl label[hidden]{display:none}
+.ctrl input,.ctrl select{height:34px;border:1px solid var(--borda);border-radius:6px;background:var(--sup);padding:0 10px;min-width:190px}
+.ctrl input{min-width:270px}
+.btn{height:34px;border:1px solid var(--acao);color:var(--acao);background:var(--sup);border-radius:6px;padding:0 14px;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--acao);color:#fff}
+.ctrl .info{margin-left:auto;color:var(--sec);font-size:13px;align-self:center}
+.ctrl .info b{font-family:var(--mono);color:var(--txt);font-weight:500}
+.legenda{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--sec);margin:0 0 10px}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+/* ---------- tabelas ---------- */
+.quadro{background:var(--sup);border:1px solid var(--borda);border-radius:8px;overflow:auto;max-height:calc(100vh - 250px)}
+table{border-collapse:separate;border-spacing:0;width:100%}
+th,td{padding:7px 10px;border-bottom:1px solid var(--borda);white-space:nowrap;text-align:left}
+thead th{position:sticky;top:0;z-index:2;background:var(--sup);font-size:12px;color:var(--sec);font-weight:600}
+thead tr.g th{text-align:center;color:var(--txt);border-bottom:0;padding-bottom:2px}
+thead tr.g + tr th{top:27px}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+tbody tr:nth-child(odd) td{background:var(--sup)}
+tbody tr.clic{cursor:pointer}
+tbody tr.clic:hover td{background:#E9EDF2}
+tbody tr.clic:focus-visible{outline:none}
+tbody tr.clic:focus-visible td{background:#E9EDF2;box-shadow:inset 0 2px 0 var(--marca),inset 0 -2px 0 var(--marca)}
+tfoot td{position:sticky;bottom:0;background:#E9EDF2;font-weight:700;border-top:1px solid var(--borda);border-bottom:0;z-index:1}
+.fixa{position:sticky;left:0;z-index:1;border-right:1px solid var(--borda)}
+thead .fixa{z-index:3}
+tfoot .fixa{z-index:2}
+.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sep{border-left:1px solid var(--borda)}
+.cod{font-family:var(--mono);color:var(--sec);font-size:12px;margin-right:8px}
+.vazio{color:var(--sec)}
+.pct{display:inline-block;min-width:68px;padding:1px 6px;border-radius:4px;text-align:right}
+.ok{background:var(--ok-bg);color:var(--ok)}
+.at{background:var(--at-bg);color:var(--at)}
+.er{background:var(--er-bg);color:var(--er)}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;background:var(--zebra);color:var(--sec)}
+.tag.at{background:var(--at-bg);color:var(--at)}
+.nada{padding:40px;text-align:center;color:var(--sec)}
+.categoria td{font-weight:600}
+td.dia{color:var(--sec)}
+.nota{font-size:12px;color:var(--sec);margin:8px 2px 0}
+
+/* ---------- modal ---------- */
+dialog{border:0;border-radius:10px;padding:0;width:min(1000px,calc(100vw - 48px));max-height:calc(100vh - 48px);
+  box-shadow:0 24px 60px rgba(16,24,40,.28);color:var(--txt)}
+dialog::backdrop{background:rgba(27,31,36,.45)}
+dialog[open]{animation:abre .16s ease-out}
+@keyframes abre{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+.mcab{position:sticky;top:0;background:var(--sup);padding:18px 22px 14px;border-bottom:1px solid var(--borda);display:flex;gap:16px;align-items:flex-start;z-index:4}
+.mcab h2{margin:0;font-size:18px}
+.mcab .meta{color:var(--sec);font-size:13px;margin-top:2px}
+.fechar{margin-left:auto;border:1px solid var(--borda);background:var(--sup);border-radius:6px;width:34px;height:34px;cursor:pointer;font-size:18px;line-height:1}
+.fechar:hover{border-color:var(--acao);color:var(--acao)}
+.mcorpo{padding:16px 22px 22px}
+.mcorpo .quadro{max-height:none}
+
+footer{max-width:1760px;margin:0 auto;padding:10px 28px 22px;color:var(--sec);font-size:12px}
+footer b{font-family:var(--mono);font-weight:500}
+.erro{max-width:720px;margin:60px auto;background:var(--sup);border:1px solid var(--borda);border-left:4px solid var(--acao);border-radius:8px;padding:20px 24px}
+.erro code{font-family:var(--mono);background:var(--zebra);padding:2px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <h1>Fast Start 2027 <span>· Conferência de volumes</span></h1>
+    <div class="upd">Atualizado em <b id="upd">—</b></div>
+  </div>
+</header>
+
+<main id="app">
+  <div class="sub" role="tablist" aria-label="Nível" id="niveis"></div>
+  <div class="ctrl">
+    <label id="l-busca">Buscar <input id="busca" type="search" placeholder="Nome ou código (ex.: 111, SV.G1.1)"></label>
+    <label id="l-gc">Gerência <select id="fgc"><option value="">Todas</option></select></label>
+    <label id="l-mes">Mês <select id="fmes"></select></label>
+    <button class="btn" id="csv" type="button">Exportar CSV</button>
+    <div class="info" id="info"></div>
+  </div>
+  <div class="legenda">
+    <span><i style="background:var(--ok-bg);border:1px solid var(--ok)"></i>≥ 100%</span>
+    <span><i style="background:var(--at-bg);border:1px solid var(--at)"></i>90% a 99,99%</span>
+    <span><i style="background:var(--er-bg);border:1px solid var(--er)"></i>&lt; 90%</span>
+    <span id="dica">Clique ou Enter numa linha para ver todos os meses</span>
+  </div>
+  <div class="quadro" id="quadro" role="tabpanel"></div>
+  <p class="nota">Meta = META_VOLUME da rota · Realizado = volume faturado (NF Acertado, Meta Neg e Em Aberto), pela chave da meta, como no SAC.
+    No mês em andamento: M. dia = META_RECUPERAVEL_ROTA de hoje · Hoje = pedidos de hoje (FX_VOL_PADRAO_WF_ONLINE, só "Inc. e Exp."), que ainda não estão no Realizado · % = (Realizado + Hoje) ÷ Meta.
+    Refrigerantes é a categoria inteira (já contém Refri Single, Retornáveis e parte de Sabores): não some com os outros produtos.</p>
+</main>
+
+<footer id="rodape"></footer>
+
+<dialog id="modal" aria-labelledby="m-tit">
+  <div class="mcab">
+    <div><h2 id="m-tit"></h2><div class="meta" id="m-meta"></div></div>
+    <button class="fechar" id="m-fechar" aria-label="Fechar detalhe">×</button>
+  </div>
+  <div class="mcorpo" id="m-corpo"></div>
+</dialog>
+
+<script>
+"use strict";
+const BASE = "../api/v1/";
+const S = { idx:null, vol:null, nivel:"empresa", mes:null, busca:"", gc:"", origem:null };
+const NIVEIS = [["empresa","Total empresa"],["gerencias","Gerência"],["supervisores","Supervisor"],["rotas","Rota"]];
+
+// ---------- formatação ----------
+const nf1 = new Intl.NumberFormat("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
+const nf2 = new Intl.NumberFormat("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const vol = v => v == null ? '<span class="vazio">—</span>' : nf1.format(v);
+const classe = p => p == null ? "" : p >= 100 ? "ok" : p >= 90 ? "at" : "er";
+const pct = p => p == null ? '<span class="vazio">—</span>' : `<span class="pct ${classe(p)}">${nf2.format(p)}%</span>`;
+const calcPct = (meta, real) => meta ? Math.round(real / meta * 10000) / 100 : null;
+const mesInfo = m => S.idx.meses.find(x => x.anomes === m) || {};
+const dataHora = iso => { const d = new Date(iso); return isNaN(d) ? iso : d.toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short"}); };
+const produtos = () => S.idx.produtos_volume;
+// mês em andamento: cada produto ganha Meta dia e Hoje (pedidos de hoje)
+const comDia = m => mesInfo(m).situacao === "parcial";
+const COLS = m => comDia(m) ? [["meta","Meta"],["meta_dia","M. dia"],["realizado","Realizado"],["hoje","Hoje"],["pct","%"]]
+                            : [["meta","Meta"],["realizado","Realizado"],["pct","%"]];
+const celula = (k, v, i) => `<td class="${i === 0 ? "sep " : ""}n${k === "meta_dia" || k === "hoje" ? " dia" : ""}">${k === "pct" ? pct(v) : vol(v)}</td>`;
+const nomeProd = p => p.nome.replace(/^Volume /, "");
+
+// ---------- carga ----------
+async function carregar(){
+  const ler = n => fetch(BASE + n, {cache:"no-store"}).then(r => { if(!r.ok) throw new Error(n + ": HTTP " + r.status); return r.json(); });
+  [S.idx, S.vol] = await Promise.all([ler("index.json"), ler("volumes.json")]);
+  S.mes = S.idx.meses.length ? S.idx.meses[S.idx.meses.length - 1].anomes : null;
+}
+
+// ---------- controles ----------
+function montarControles(){
+  const nv = document.getElementById("niveis");
+  nv.innerHTML = NIVEIS.map(([id, nome]) => `<button type="button" role="tab" data-n="${id}" aria-selected="${id === S.nivel}" tabindex="${id === S.nivel ? 0 : -1}">${nome}</button>`).join("");
+  nv.onclick = e => { const b = e.target.closest("button"); if (b) trocarNivel(b.dataset.n); };
+  nv.onkeydown = e => {
+    const i = NIVEIS.findIndex(([id]) => id === S.nivel);
+    if (e.key === "ArrowRight") trocarNivel(NIVEIS[(i + 1) % NIVEIS.length][0], true);
+    if (e.key === "ArrowLeft") trocarNivel(NIVEIS[(i - 1 + NIVEIS.length) % NIVEIS.length][0], true);
+  };
+  document.getElementById("fgc").innerHTML += S.idx.gerencias.map(g => `<option value="${g.id}">${esc(g.id)} · ${esc(g.nome)}</option>`).join("");
+  document.getElementById("fmes").innerHTML = S.idx.meses.map(m =>
+    `<option value="${m.anomes}" ${m.anomes === S.mes ? "selected" : ""}>${m.rotulo} (${m.situacao})</option>`).join("");
+  document.getElementById("busca").oninput = e => { S.busca = e.target.value.trim().toLowerCase(); desenhar(); };
+  document.getElementById("fgc").onchange = e => { S.gc = e.target.value; desenhar(); };
+  document.getElementById("fmes").onchange = e => { S.mes = e.target.value; desenhar(); };
+  document.getElementById("csv").onclick = exportarCSV;
+}
+
+function trocarNivel(n, foco){
+  S.nivel = n;
+  document.querySelectorAll("#niveis button").forEach(b => { const on = b.dataset.n === n; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; if (on && foco) b.focus(); });
+  desenhar();
+}
+
+// ---------- dados da visão ----------
+function linhas(){
+  const lista = S.vol[S.nivel] || [];
+  return lista.filter(x => (!S.gc || S.nivel === "gerencias" ? (!S.gc || x.id === S.gc) : x.gc === S.gc)
+    && (!S.busca || x.id.toLowerCase().includes(S.busca) || (x.nome || "").toLowerCase().includes(S.busca)));
+}
+
+// Tabela "produto x meses" (Total empresa e detalhe do modal)
+function tabelaMeses(ent){
+  const meses = S.idx.meses;
+  const cab1 = `<tr class="g"><th class="fixa"></th>${meses.map(m => `<th class="sep" colspan="${COLS(m.anomes).length}">${m.rotulo} <span class="tag ${m.situacao === "parcial" ? "at" : ""}">${m.situacao}</span></th>`).join("")}</tr>`;
+  const cab2 = `<tr><th class="fixa" scope="col">Produto</th>${meses.map(m => COLS(m.anomes).map(([, t], i) => `<th class="${i === 0 ? "sep " : ""}n" scope="col">${t}</th>`).join("")).join("")}</tr>`;
+  const corpo = produtos().map(p => `<tr class="${p.id === "refrigerantes" ? "categoria" : ""}"><td class="fixa">${esc(nomeProd(p))}${p.id === "refrigerantes" ? ' <span class="cod">categoria</span>' : ""}</td>` +
+    meses.map(m => { const x = ent.meses[m.anomes]?.[p.id] || {};
+      return COLS(m.anomes).map(([k], i) => celula(k, x[k], i)).join(""); }).join("") + `</tr>`).join("");
+  return `<table><thead>${cab1}${cab2}</thead><tbody>${corpo}</tbody></table>`;
+}
+
+function desenhar(){
+  const emp = S.nivel === "empresa";
+  document.getElementById("l-busca").hidden = emp;
+  document.getElementById("l-gc").hidden = emp;
+  document.getElementById("l-mes").hidden = emp;
+  document.getElementById("dica").hidden = emp;
+  const q = document.getElementById("quadro");
+  const parcial = S.idx.meses.some(m => m.situacao === "parcial");
+
+  if (emp){
+    document.getElementById("info").innerHTML = `<b>${S.idx.meses.length}</b> meses` + (parcial ? ` · <span class="tag at">mês parcial: realizado até ontem</span>` : "");
+    q.innerHTML = tabelaMeses(S.vol.empresa);
+    return;
+  }
+
+  const ls = linhas();
+  const total = (S.vol[S.nivel] || []).length;
+  document.getElementById("info").innerHTML = `<b>${ls.length}</b> de <b>${total}</b> · <b>${mesInfo(S.mes).rotulo}</b>` +
+    (mesInfo(S.mes).situacao === "parcial" ? ` · <span class="tag at">mês parcial: realizado até ontem</span>` : "");
+  if (!ls.length){ q.innerHTML = `<div class="nada">Nenhuma linha com esses filtros.</div>`; return; }
+
+  const extra = S.nivel === "rotas" ? [["sv","SV"],["gc","GC"]] : S.nivel === "supervisores" ? [["gc","GC"]] : [];
+  const titulo = {gerencias:"Gerência", supervisores:"Supervisor", rotas:"Rota / consultor"}[S.nivel];
+  const cab1 = `<tr class="g"><th class="fixa"></th>${extra.map(() => "<th></th>").join("")}${produtos().map(p => `<th class="sep" colspan="${COLS(S.mes).length}">${esc(nomeProd(p))}</th>`).join("")}</tr>`;
+  const cab2 = `<tr><th class="fixa" scope="col">${titulo}</th>${extra.map(([, t]) => `<th scope="col">${t}</th>`).join("")}` +
+    produtos().map(() => COLS(S.mes).map(([, t], i) => `<th class="${i === 0 ? "sep " : ""}n" scope="col">${t}</th>`).join("")).join("") + `</tr>`;
+  const corpo = ls.map(x => `<tr class="clic" tabindex="0" data-id="${esc(x.id)}">
+      <td class="fixa"><span class="cod">${esc(x.id)}</span>${esc(x.nome)}</td>
+      ${extra.map(([k]) => `<td><span class="cod">${esc(x[k])}</span></td>`).join("")}
+      ${produtos().map(p => { const v = x.meses[S.mes]?.[p.id] || {};
+        return COLS(S.mes).map(([k], i) => celula(k, v[k], i)).join(""); }).join("")}</tr>`).join("");
+  // total das linhas filtradas (para bater com o SAC por recorte)
+  const soma = produtos().map(p => {
+    const tot = k => ls.reduce((s, x) => s + (x.meses[S.mes]?.[p.id]?.[k] || 0), 0);
+    const t = {meta: tot("meta"), meta_dia: tot("meta_dia"), realizado: tot("realizado"), hoje: tot("hoje")};
+    t.pct = calcPct(t.meta, t.realizado + (comDia(S.mes) ? t.hoje : 0));
+    return COLS(S.mes).map(([k], i) => celula(k, t[k], i)).join(""); }).join("");
+  const rodape = `<tr><td class="fixa">Total das ${ls.length} linhas</td>${extra.map(() => "<td></td>").join("")}${soma}</tr>`;
+  q.innerHTML = `<table><caption class="sr">Meta x realizado por ${titulo}</caption><thead>${cab1}${cab2}</thead><tbody>${corpo}</tbody><tfoot>${rodape}</tfoot></table>`;
+}
+
+// ---------- detalhe (modal) ----------
+function abrirDetalhe(id, origem){
+  const x = (S.vol[S.nivel] || []).find(e => e.id === id); if (!x) return;
+  S.origem = origem || null;
+  document.getElementById("m-tit").innerHTML = `<span class="cod">${esc(x.id)}</span>${esc(x.nome)}`;
+  const nivel = {gerencias:"Gerência", supervisores:"Supervisor", rotas:"Rota"}[S.nivel];
+  document.getElementById("m-meta").textContent = [nivel, x.sv && `SV ${x.sv}`, x.gc && S.nivel !== "gerencias" && `GC ${x.gc}`].filter(Boolean).join(" · ");
+  document.getElementById("m-corpo").innerHTML = `<div class="quadro">${tabelaMeses(x)}</div>`;
+  document.getElementById("modal").showModal();
+  document.getElementById("m-fechar").focus();
+}
+const fechar = () => { const d = document.getElementById("modal"); if (d.open) d.close(); };
+document.getElementById("m-fechar").onclick = fechar;
+document.getElementById("modal").addEventListener("click", e => { if (e.target.id === "modal") fechar(); });
+document.getElementById("modal").addEventListener("close", () => { if (S.origem && document.contains(S.origem)) S.origem.focus(); });
+document.getElementById("quadro").addEventListener("click", e => { const tr = e.target.closest("tr.clic"); if (tr) abrirDetalhe(tr.dataset.id, tr); });
+document.getElementById("quadro").addEventListener("keydown", e => {
+  const tr = e.target.closest("tr.clic"); if (!tr) return;
+  if (e.key === "Enter" || e.key === " "){ e.preventDefault(); abrirDetalhe(tr.dataset.id, tr); }
+  if (e.key === "ArrowDown" && tr.nextElementSibling){ e.preventDefault(); tr.nextElementSibling.focus(); }
+  if (e.key === "ArrowUp" && tr.previousElementSibling){ e.preventDefault(); tr.previousElementSibling.focus(); }
+});
+
+// ---------- CSV (Excel em português: ponto e vírgula e vírgula decimal) ----------
+function exportarCSV(){
+  const n = v => v == null ? "" : String(v).replace(".", ",");
+  const cel = v => /[;"\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v ?? "");
+  let linhasCsv, nome;
+  if (S.nivel === "empresa"){
+    linhasCsv = [["Mes", "Situacao", "Produto", "Meta", "Meta dia", "Realizado", "Hoje", "Pct"]];
+    for (const m of S.idx.meses) for (const p of produtos()){ const x = S.vol.empresa.meses[m.anomes]?.[p.id] || {};
+      linhasCsv.push([m.anomes, m.situacao, nomeProd(p), n(x.meta), n(x.meta_dia), n(x.realizado), n(x.hoje), n(x.pct)]); }
+    nome = "fast-start-volumes-empresa.csv";
+  } else {
+    const extra = S.nivel === "rotas" ? ["sv","gc"] : S.nivel === "supervisores" ? ["gc"] : [];
+    linhasCsv = [["Codigo", "Nome", ...extra.map(e => e.toUpperCase()), ...produtos().flatMap(p => COLS(S.mes).map(([, t]) => `${nomeProd(p)} ${t}`))]];
+    for (const x of linhas()) linhasCsv.push([x.id, x.nome, ...extra.map(e => x[e]),
+      ...produtos().flatMap(p => { const v = x.meses[S.mes]?.[p.id] || {}; return COLS(S.mes).map(([k]) => n(v[k])); })]);
+    nome = `fast-start-volumes-${S.nivel}-${S.mes}.csv`;
+  }
+  const texto = "\ufeff" + linhasCsv.map(l => l.map(cel).join(";")).join("\r\n");
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(new Blob([texto], {type:"text/csv;charset=utf-8"})), download: nome});
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+// ---------- início ----------
+carregar().then(() => {
+  if (!S.idx.produtos_volume || !S.vol) throw new Error("API antiga: rode o gerar_api.py de novo para criar o volumes.json");
+  document.getElementById("upd").textContent = dataHora(S.idx.atualizado_em);
+  document.getElementById("rodape").innerHTML = `Fonte: SAP Datasphere (via gerar_api.py) · gerado em <b>${esc(dataHora(S.idx.atualizado_em))}</b> · meses: ` +
+    S.idx.meses.map(m => `${m.rotulo} (${m.situacao})`).join(", ") + ` · tela somente leitura`;
+  montarControles();
+  // atalhos pelo endereço: #nivel=rotas, #nivel=supervisores&detalhe=SV.G1.1
+  const h = new URLSearchParams(location.hash.slice(1));
+  trocarNivel(NIVEIS.some(([id]) => id === h.get("nivel")) ? h.get("nivel") : "empresa");
+  if (h.get("detalhe")) abrirDetalhe(h.get("detalhe"));
+}).catch(err => {
+  document.getElementById("app").innerHTML = `<div class="erro"><h2 style="margin-top:0">Não foi possível ler a API</h2>
+    <p>${esc(err.message)}</p>
+    <p>Abra a tela pelo servidor local, de dentro da pasta <code>backend</code>:</p>
+    <p><code>python scripts\\servir.py</code></p>
+    <p>Se a pasta <code>api/v1</code> estiver vazia ou antiga, gere antes: <code>python scripts\\gerar_api.py --meses 202611,202612</code></p></div>`;
+});
+</script>
+</body>
+</html>

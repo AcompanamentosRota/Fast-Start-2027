@@ -1,0 +1,331 @@
+{
+ "atualizado_em": "2026-12-18T13:18:48-03:00",
+ "incentivo": "Fast Start 2027",
+ "periodo": {
+  "inicio": "202701",
+  "fim": "202704"
+ },
+ "meses": [
+  {
+   "anomes": "202611",
+   "rotulo": "Nov/26",
+   "situacao": "fechado"
+  },
+  {
+   "anomes": "202612",
+   "rotulo": "Dez/26",
+   "situacao": "parcial"
+  }
+ ],
+ "pilares": [
+  {
+   "id": "sabores",
+   "nome": "Volume Sabores"
+  },
+  {
+   "id": "retornaveis",
+   "nome": "Volume Retornáveis"
+  },
+  {
+   "id": "refri_single",
+   "nome": "Volume Refri Single"
+  },
+  {
+   "id": "sucos",
+   "nome": "Volume Sucos"
+  },
+  {
+   "id": "powerade",
+   "nome": "Volume Powerade"
+  },
+  {
+   "id": "aperitivos",
+   "nome": "Volume Aperitivos"
+  },
+  {
+   "id": "missoes",
+   "nome": "Missões Guiadas"
+  }
+ ],
+ "cargos": [
+  {
+   "id": "gc",
+   "nome": "Gerente Comercial",
+   "pilares": [
+    "sabores",
+    "retornaveis",
+    "sucos",
+    "powerade",
+    "aperitivos"
+   ]
+  },
+  {
+   "id": "sv_mista",
+   "nome": "Supervisor Mista",
+   "pilares": [
+    "sabores",
+    "retornaveis",
+    "sucos",
+    "powerade",
+    "aperitivos"
+   ]
+  },
+  {
+   "id": "sv_segmentada",
+   "nome": "Supervisor Segmentada",
+   "pilares": [
+    "sabores",
+    "refri_single",
+    "powerade",
+    "sucos",
+    "aperitivos"
+   ]
+  },
+  {
+   "id": "consultor_mista",
+   "nome": "Consultor Mista",
+   "pilares": [
+    "sabores",
+    "retornaveis",
+    "sucos",
+    "powerade",
+    "missoes"
+   ]
+  },
+  {
+   "id": "consultor_segmentada",
+   "nome": "Consultor Segmentada",
+   "pilares": [
+    "sabores",
+    "refri_single",
+    "powerade",
+    "sucos",
+    "missoes"
+   ]
+  }
+ ],
+ "trocas_de_pilar": {
+  "gc": {
+   "AT": {
+    "retornaveis": "refri_single"
+   }
+  },
+  "por_mes": {}
+ },
+ "faixas": [
+  {
+   "a_partir_de_pct": 105.01,
+   "pontos": 5
+  },
+  {
+   "a_partir_de_pct": 100.0,
+   "pontos": 3
+  },
+  {
+   "a_partir_de_pct": 90.0,
+   "pontos": 2
+  },
+  {
+   "a_partir_de_pct": 0,
+   "pontos": 0
+  }
+ ],
+ "gatilhos": {
+  "volume_refrigerantes_pct": 95.0,
+  "pontos": {
+   "gc": 70,
+   "sv_mista": 70,
+   "sv_segmentada": 70,
+   "consultor_mista": 15,
+   "consultor_segmentada": 15
+  },
+  "pontos_acompanhante_gc": 80
+ },
+ "pontos_confronto": 5,
+ "premios": {
+  "gc": {
+   "1": "Viagem internacional + voucher de R$ 7.000",
+   "2": "Viagem internacional + voucher de R$ 4.000",
+   "3": "Viagem internacional + voucher de R$ 3.000",
+   "4": "Viagem internacional",
+   "5": "iPhone 18 Pro Max + R$ 2.000 em produtos",
+   "6": "iPhone 18 Pro Max"
+  },
+  "sv_mista": {
+   "1": "Premiação dos 3 primeiros (a definir)",
+   "2": "Premiação dos 3 primeiros (a definir)",
+   "3": "Premiação dos 3 primeiros (a definir)",
+   "4": "Premiação do 4º ao 12º (a definir)",
+   "5": "Premiação do 4º ao 12º (a definir)",
+   "6": "Premiação do 4º ao 12º (a definir)",
+   "7": "Premiação do 4º ao 12º (a definir)",
+   "8": "Premiação do 4º ao 12º (a definir)",
+   "9": "Premiação do 4º ao 12º (a definir)",
+   "10": "Premiação do 4º ao 12º (a definir)",
+   "11": "Premiação do 4º ao 12º (a definir)",
+   "12": "Premiação do 4º ao 12º (a definir)"
+  },
+  "sv_segmentada": {
+   "1": "Premiação dos 2 primeiros (a definir)",
+   "2": "Premiação dos 2 primeiros (a definir)"
+  },
+  "consultor_mista": {
+   "1": "Produtos (valor a definir)",
+   "2": "Produtos (valor a definir)",
+   "3": "Produtos (valor a definir)",
+   "4": "Produtos (valor a definir)",
+   "5": "Produtos (valor a definir)",
+   "6": "Produtos (valor a definir)",
+   "7": "Produtos (valor a definir)",
+   "8": "Produtos (valor a definir)",
+   "9": "Produtos (valor a definir)",
+   "10": "Produtos (valor a definir)",
+   "11": "Produtos (valor a definir)",
+   "12": "Produtos (valor a definir)",
+   "13": "Produtos (valor a definir)",
+   "14": "Produtos (valor a definir)",
+   "15": "Produtos (valor a definir)",
+   "16": "Produtos (valor a definir)",
+   "17": "Produtos (valor a definir)",
+   "18": "Produtos (valor a definir)",
+   "19": "Produtos (valor a definir)",
+   "20": "Produtos (valor a definir)",
+   "21": "Produtos (valor a definir)",
+   "22": "Produtos (valor a definir)",
+   "23": "Produtos (valor a definir)",
+   "24": "Produtos (valor a definir)",
+   "25": "Produtos (valor a definir)",
+   "26": "Produtos (valor a definir)",
+   "27": "Produtos (valor a definir)",
+   "28": "Produtos (valor a definir)",
+   "29": "Produtos (valor a definir)",
+   "30": "Produtos (valor a definir)",
+   "31": "Produtos (valor a definir)",
+   "32": "Produtos (valor a definir)",
+   "33": "Produtos (valor a definir)",
+   "34": "Produtos (valor a definir)",
+   "35": "Produtos (valor a definir)",
+   "36": "Produtos (valor a definir)",
+   "37": "Produtos (valor a definir)",
+   "38": "Produtos (valor a definir)",
+   "39": "Produtos (valor a definir)",
+   "40": "Produtos (valor a definir)"
+  },
+  "consultor_segmentada": {
+   "1": "Produtos (valor a definir)",
+   "2": "Produtos (valor a definir)",
+   "3": "Produtos (valor a definir)",
+   "4": "Produtos (valor a definir)",
+   "5": "Produtos (valor a definir)",
+   "6": "Produtos (valor a definir)",
+   "7": "Produtos (valor a definir)",
+   "8": "Produtos (valor a definir)",
+   "9": "Produtos (valor a definir)",
+   "10": "Produtos (valor a definir)"
+  }
+ },
+ "gerencias": [
+  {
+   "id": "G1",
+   "nome": "Goiânia 01"
+  },
+  {
+   "id": "G2",
+   "nome": "Goiânia 02"
+  },
+  {
+   "id": "G3",
+   "nome": "Goiânia 03"
+  },
+  {
+   "id": "AP",
+   "nome": "Aparecida"
+  },
+  {
+   "id": "AN",
+   "nome": "Anápolis"
+  },
+  {
+   "id": "AT",
+   "nome": "Atacados"
+  },
+  {
+   "id": "RV",
+   "nome": "Rio Verde"
+  },
+  {
+   "id": "SL",
+   "nome": "São Luís"
+  },
+  {
+   "id": "IT_MO",
+   "nome": "Itumbiara / Morrinhos"
+  },
+  {
+   "id": "PA_DI",
+   "nome": "Palmas / Dianópolis"
+  },
+  {
+   "id": "UR_RI",
+   "nome": "Uruaçu / Rialma"
+  },
+  {
+   "id": "GU_PO",
+   "nome": "Gurupi / Porangatu"
+  }
+ ],
+ "produtos_volume": [
+  {
+   "id": "sabores",
+   "nome": "Volume Sabores"
+  },
+  {
+   "id": "retornaveis",
+   "nome": "Volume Retornáveis"
+  },
+  {
+   "id": "refri_single",
+   "nome": "Volume Refri Single"
+  },
+  {
+   "id": "sucos",
+   "nome": "Volume Sucos"
+  },
+  {
+   "id": "powerade",
+   "nome": "Volume Powerade"
+  },
+  {
+   "id": "aperitivos",
+   "nome": "Volume Aperitivos"
+  },
+  {
+   "id": "refrigerantes",
+   "nome": "Volume Refrigerantes"
+  }
+ ],
+ "arquivos": {
+  "volumes": "volumes.json",
+  "gerentes": "gerentes.json",
+  "supervisores": "supervisores.json",
+  "consultores": "consultores.json",
+  "ranking": "ranking.json",
+  "confrontos": "confrontos.json"
+ },
+ "avisos": [
+  "Rotas sem canal (fora dos pontos e do ranking de consultor, mas somam no SV e no GC): 151, 251, 331, 431, A41, A42, A43, A44, C28, C31, I31, M31, O21, P41, P42, R31, R32, S31, T07, T17, T24, T29, T30, T31, T37, T39, T40, T59, T61, U31",
+  "SV.AN.4: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.AT.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.G1.5: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.G2.5: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.G3.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.IT.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.MO.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.PA.4: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.PO.2: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.RI.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.RV.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.SL.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)",
+  "SV.UR.3: nenhuma rota com canal; fora do ranking (informe em config/canais.json -> supervisores)"
+ ]
+}

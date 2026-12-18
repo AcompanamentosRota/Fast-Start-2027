@@ -1,0 +1,1529 @@
+{
+ "atualizado_em": "2026-12-18T13:18:48-03:00",
+ "itens": [
+  {
+   "id": "G1",
+   "nome": "Goiânia 01",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "G1",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 125331.4,
+       "realizado": 113758.5,
+       "pct": 90.77,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 72730.4,
+       "realizado": 64012.4,
+       "pct": 88.01,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 17589.5,
+       "realizado": 9724.4,
+       "pct": 55.29,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 3182.2,
+       "realizado": 3058.1,
+       "pct": 96.1,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4586.6,
+       "realizado": 5477.2,
+       "pct": 119.42,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 495000.0,
+      "realizado": 504804.2,
+      "pct": 101.98
+     },
+     "pontos_pilares": 9,
+     "pontos_confrontos": 0,
+     "pontos": 9
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 139405.5,
+       "realizado": 30482.9,
+       "pct": 21.87,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 74860.0,
+       "realizado": 40569.8,
+       "pct": 54.19,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 18829.4,
+       "realizado": 5528.6,
+       "pct": 29.36,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 3636.7,
+       "realizado": 1612.8,
+       "pct": 44.35,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 5376.0,
+       "realizado": 5668.2,
+       "pct": 105.44,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 600000.0,
+      "realizado": 151419.4,
+      "pct": 25.24
+     },
+     "pontos_pilares": 5,
+     "pontos_confrontos": 0,
+     "pontos": 5
+    }
+   },
+   "acumulado": {
+    "pontos": 14,
+    "refrigerantes": {
+     "meta": 1095000.0,
+     "realizado": 656223.6,
+     "pct": 59.93
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 9,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.G1.1",
+    "SV.G1.2",
+    "SV.G1.3",
+    "SV.G1.5"
+   ]
+  },
+  {
+   "id": "G2",
+   "nome": "Goiânia 02",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "G2",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 99340.8,
+       "realizado": 109317.0,
+       "pct": 110.04,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 71996.8,
+       "realizado": 64690.3,
+       "pct": 89.85,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 19974.5,
+       "realizado": 18904.9,
+       "pct": 94.65,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4138.5,
+       "realizado": 5668.9,
+       "pct": 136.98,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 5303.9,
+       "realizado": 7793.2,
+       "pct": 146.93,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 420000.0,
+      "realizado": 426094.1,
+      "pct": 101.45
+     },
+     "pontos_pilares": 17,
+     "pontos_confrontos": 0,
+     "pontos": 17
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 131437.3,
+       "realizado": 57147.9,
+       "pct": 43.48,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 75103.5,
+       "realizado": 42069.7,
+       "pct": 56.02,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 21444.2,
+       "realizado": 9575.8,
+       "pct": 44.65,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4729.7,
+       "realizado": 4270.0,
+       "pct": 90.28,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 6144.0,
+       "realizado": 13635.5,
+       "pct": 221.93,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 560000.0,
+      "realizado": 267495.9,
+      "pct": 47.77
+     },
+     "pontos_pilares": 7,
+     "pontos_confrontos": 0,
+     "pontos": 7
+    }
+   },
+   "acumulado": {
+    "pontos": 24,
+    "refrigerantes": {
+     "meta": 980000.0,
+     "realizado": 693590.0,
+     "pct": 70.77
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 1,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.G2.1",
+    "SV.G2.2",
+    "SV.G2.3",
+    "SV.G2.5"
+   ]
+  },
+  {
+   "id": "G3",
+   "nome": "Goiânia 03",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "G3",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 25636.3,
+       "realizado": 23453.0,
+       "pct": 91.48,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 27757.4,
+       "realizado": 24692.3,
+       "pct": 88.96,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 6670.2,
+       "realizado": 4594.7,
+       "pct": 68.88,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 1904.4,
+       "realizado": 2058.0,
+       "pct": 108.06,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 2113.3,
+       "realizado": 2269.5,
+       "pct": 107.39,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 187000.0,
+      "realizado": 178574.7,
+      "pct": 95.49
+     },
+     "pontos_pilares": 12,
+     "pontos_confrontos": 0,
+     "pontos": 12
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 28818.0,
+       "realizado": 16397.8,
+       "pct": 56.9,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 28453.9,
+       "realizado": 18495.5,
+       "pct": 65.0,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 7229.7,
+       "realizado": 4031.4,
+       "pct": 55.76,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2176.5,
+       "realizado": 1346.6,
+       "pct": 61.87,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 2471.1,
+       "realizado": 3427.6,
+       "pct": 138.71,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 215000.0,
+      "realizado": 128886.3,
+      "pct": 59.95
+     },
+     "pontos_pilares": 5,
+     "pontos_confrontos": 0,
+     "pontos": 5
+    }
+   },
+   "acumulado": {
+    "pontos": 17,
+    "refrigerantes": {
+     "meta": 402000.0,
+     "realizado": 307461.0,
+     "pct": 76.48
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 4,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.G3.1",
+    "SV.G3.2",
+    "SV.G3.3"
+   ]
+  },
+  {
+   "id": "AP",
+   "nome": "Aparecida",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "AP",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 92288.5,
+       "realizado": 92226.5,
+       "pct": 99.93,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 92366.8,
+       "realizado": 82288.5,
+       "pct": 89.09,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 16631.8,
+       "realizado": 13051.0,
+       "pct": 78.47,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2211.9,
+       "realizado": 2566.8,
+       "pct": 116.05,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4753.4,
+       "realizado": 4221.9,
+       "pct": 88.82,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 288000.0,
+      "realizado": 293173.0,
+      "pct": 101.8
+     },
+     "pontos_pilares": 7,
+     "pontos_confrontos": 0,
+     "pontos": 7
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 120889.3,
+       "realizado": 50068.3,
+       "pct": 41.42,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 95401.1,
+       "realizado": 51169.5,
+       "pct": 53.64,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 17899.4,
+       "realizado": 9424.0,
+       "pct": 52.65,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2527.8,
+       "realizado": 2148.3,
+       "pct": 84.98,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 5570.2,
+       "realizado": 3152.1,
+       "pct": 56.59,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 365000.0,
+      "realizado": 219823.8,
+      "pct": 60.23
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 7,
+    "refrigerantes": {
+     "meta": 653000.0,
+     "realizado": 512996.8,
+     "pct": 78.56
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 10,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.AP.1",
+    "SV.AP.2",
+    "SV.AP.3"
+   ]
+  },
+  {
+   "id": "AN",
+   "nome": "Anápolis",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "AN",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 93730.6,
+       "realizado": 92391.4,
+       "pct": 98.57,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 69740.1,
+       "realizado": 61015.0,
+       "pct": 87.49,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 24781.1,
+       "realizado": 13719.2,
+       "pct": 55.36,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 3257.7,
+       "realizado": 3228.2,
+       "pct": 99.09,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 7437.9,
+       "realizado": 9774.9,
+       "pct": 131.42,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 306800.0,
+      "realizado": 282590.4,
+      "pct": 92.11
+     },
+     "pontos_pilares": 9,
+     "pontos_confrontos": 0,
+     "pontos": 9
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 126466.1,
+       "realizado": 45243.8,
+       "pct": 35.78,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 72647.6,
+       "realizado": 41031.8,
+       "pct": 56.48,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 25725.5,
+       "realizado": 11687.3,
+       "pct": 45.43,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 3723.1,
+       "realizado": 1967.3,
+       "pct": 52.84,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 8732.9,
+       "realizado": 10803.6,
+       "pct": 123.71,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 372000.0,
+      "realizado": 144758.6,
+      "pct": 38.91
+     },
+     "pontos_pilares": 5,
+     "pontos_confrontos": 0,
+     "pontos": 5
+    }
+   },
+   "acumulado": {
+    "pontos": 14,
+    "refrigerantes": {
+     "meta": 678800.0,
+     "realizado": 427349.0,
+     "pct": 62.96
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 8,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.AN.1",
+    "SV.AN.2",
+    "SV.AN.3",
+    "SV.AN.4"
+   ]
+  },
+  {
+   "id": "AT",
+   "nome": "Atacados",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "AT",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 97217.2,
+       "realizado": 133323.7,
+       "pct": 137.14,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "refri_single": {
+       "meta": 408885.7,
+       "realizado": 397823.3,
+       "pct": 97.29,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 12311.4,
+       "realizado": 15664.7,
+       "pct": 127.24,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 3596.7,
+       "realizado": 5077.4,
+       "pct": 141.17,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 10558.8,
+       "realizado": 13739.3,
+       "pct": 130.12,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 2278000.0,
+      "realizado": 2268711.4,
+      "pct": 99.59
+     },
+     "pontos_pilares": 22,
+     "pontos_confrontos": 0,
+     "pontos": 22
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 143971.9,
+       "realizado": 29148.5,
+       "pct": 20.25,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "refri_single": {
+       "meta": 434631.8,
+       "realizado": 178221.1,
+       "pct": 41.01,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 13968.2,
+       "realizado": 1994.7,
+       "pct": 14.28,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4110.5,
+       "realizado": 1890.0,
+       "pct": 45.98,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 12395.0,
+       "realizado": 3798.4,
+       "pct": 30.64,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 2710000.0,
+      "realizado": 330645.5,
+      "pct": 12.2
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 22,
+    "refrigerantes": {
+     "meta": 4988000.0,
+     "realizado": 2599356.9,
+     "pct": 52.11
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 3,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.AT.1",
+    "SV.AT.2",
+    "SV.AT.3"
+   ]
+  },
+  {
+   "id": "RV",
+   "nome": "Rio Verde",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "RV",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 56383.5,
+       "realizado": 60308.7,
+       "pct": 106.96,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 36029.8,
+       "realizado": 35408.5,
+       "pct": 98.28,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 21219.4,
+       "realizado": 17571.9,
+       "pct": 82.81,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2068.7,
+       "realizado": 3411.6,
+       "pct": 164.91,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 3526.9,
+       "realizado": 3538.2,
+       "pct": 100.32,
+       "pontos": 3,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 325000.0,
+      "realizado": 334767.3,
+      "pct": 103.01
+     },
+     "pontos_pilares": 15,
+     "pontos_confrontos": 0,
+     "pontos": 15
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 72085.0,
+       "realizado": 25881.0,
+       "pct": 35.9,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 37917.5,
+       "realizado": 16817.6,
+       "pct": 44.35,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 22945.9,
+       "realizado": 7268.0,
+       "pct": 31.67,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2364.3,
+       "realizado": 1665.0,
+       "pct": 70.42,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4106.7,
+       "realizado": 2534.8,
+       "pct": 61.72,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 400000.0,
+      "realizado": 107104.5,
+      "pct": 26.78
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 15,
+    "refrigerantes": {
+     "meta": 725000.0,
+     "realizado": 441871.8,
+     "pct": 60.95
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 6,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.RV.1",
+    "SV.RV.2",
+    "SV.RV.3"
+   ]
+  },
+  {
+   "id": "SL",
+   "nome": "São Luís",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "SL",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 27953.4,
+       "realizado": 31136.9,
+       "pct": 111.39,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 30916.6,
+       "realizado": 27933.9,
+       "pct": 90.35,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 12418.3,
+       "realizado": 9388.2,
+       "pct": 75.6,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 1104.5,
+       "realizado": 1411.4,
+       "pct": 127.79,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 1752.5,
+       "realizado": 1624.7,
+       "pct": 92.7,
+       "pontos": 2,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 148000.0,
+      "realizado": 148833.4,
+      "pct": 100.56
+     },
+     "pontos_pilares": 14,
+     "pontos_confrontos": 0,
+     "pontos": 14
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 34351.0,
+       "realizado": 13705.9,
+       "pct": 39.9,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 31859.9,
+       "realizado": 18600.4,
+       "pct": 58.38,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 13425.1,
+       "realizado": 4601.5,
+       "pct": 34.28,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 1262.3,
+       "realizado": 774.0,
+       "pct": 61.32,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 2028.9,
+       "realizado": 547.8,
+       "pct": 27.0,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 170000.0,
+      "realizado": 68264.5,
+      "pct": 40.16
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 14,
+    "refrigerantes": {
+     "meta": 318000.0,
+     "realizado": 217097.9,
+     "pct": 68.27
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 7,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.SL.1",
+    "SV.SL.2",
+    "SV.SL.3"
+   ]
+  },
+  {
+   "id": "IT_MO",
+   "nome": "Itumbiara / Morrinhos",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "IT_MO",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 65148.8,
+       "realizado": 82560.0,
+       "pct": 126.73,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 53054.0,
+       "realizado": 53078.0,
+       "pct": 100.05,
+       "pontos": 3,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 27036.7,
+       "realizado": 21780.4,
+       "pct": 80.56,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2545.7,
+       "realizado": 3250.0,
+       "pct": 127.66,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4410.6,
+       "realizado": 5777.7,
+       "pct": 131.0,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 316200.0,
+      "realizado": 329853.6,
+      "pct": 104.32
+     },
+     "pontos_pilares": 18,
+     "pontos_confrontos": 0,
+     "pontos": 18
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 101273.2,
+       "realizado": 42454.6,
+       "pct": 41.92,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 57851.0,
+       "realizado": 30920.3,
+       "pct": 53.45,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 29139.0,
+       "realizado": 11288.2,
+       "pct": 38.74,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2909.4,
+       "realizado": 1682.4,
+       "pct": 57.83,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 5137.4,
+       "realizado": 6873.3,
+       "pct": 133.79,
+       "pontos": 5,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 430000.0,
+      "realizado": 188692.6,
+      "pct": 43.88
+     },
+     "pontos_pilares": 5,
+     "pontos_confrontos": 0,
+     "pontos": 5
+    }
+   },
+   "acumulado": {
+    "pontos": 23,
+    "refrigerantes": {
+     "meta": 746200.0,
+     "realizado": 518546.2,
+     "pct": 69.49
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 2,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.IT.1",
+    "SV.IT.2",
+    "SV.IT.3",
+    "SV.MO.1",
+    "SV.MO.2",
+    "SV.MO.3"
+   ]
+  },
+  {
+   "id": "PA_DI",
+   "nome": "Palmas / Dianópolis",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "PA_DI",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 128046.6,
+       "realizado": 140384.5,
+       "pct": 109.64,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 21867.0,
+       "realizado": 23624.1,
+       "pct": 108.04,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 28763.0,
+       "realizado": 25684.1,
+       "pct": 89.3,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4218.6,
+       "realizado": 5453.7,
+       "pct": 129.28,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 6869.3,
+       "realizado": 5863.5,
+       "pct": 85.36,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 543000.0,
+      "realizado": 566612.4,
+      "pct": 104.35
+     },
+     "pontos_pilares": 15,
+     "pontos_confrontos": 0,
+     "pontos": 15
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 144763.5,
+       "realizado": 92064.1,
+       "pct": 63.6,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 30342.3,
+       "realizado": 12898.9,
+       "pct": 42.51,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 31156.8,
+       "realizado": 15504.4,
+       "pct": 49.76,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4821.3,
+       "realizado": 3197.2,
+       "pct": 66.31,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 7932.8,
+       "realizado": 3428.0,
+       "pct": 43.21,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 620000.0,
+      "realizado": 397741.0,
+      "pct": 64.15
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 15,
+    "refrigerantes": {
+     "meta": 1163000.0,
+     "realizado": 964353.4,
+     "pct": 82.92
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 5,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.DI.1",
+    "SV.PA.1",
+    "SV.PA.2",
+    "SV.PA.3",
+    "SV.PA.4"
+   ]
+  },
+  {
+   "id": "UR_RI",
+   "nome": "Uruaçu / Rialma",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "UR_RI",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 70559.3,
+       "realizado": 69341.4,
+       "pct": 98.27,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 61972.6,
+       "realizado": 54142.7,
+       "pct": 87.37,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 29771.5,
+       "realizado": 21422.8,
+       "pct": 71.96,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4311.6,
+       "realizado": 4352.4,
+       "pct": 100.94,
+       "pontos": 3,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4997.0,
+       "realizado": 3074.0,
+       "pct": 61.52,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 360000.0,
+      "realizado": 378182.8,
+      "pct": 105.05
+     },
+     "pontos_pilares": 5,
+     "pontos_confrontos": 0,
+     "pontos": 5
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 75996.2,
+       "realizado": 41638.0,
+       "pct": 54.79,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 63353.3,
+       "realizado": 36375.3,
+       "pct": 57.42,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 32021.7,
+       "realizado": 12848.9,
+       "pct": 40.13,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 4927.6,
+       "realizado": 3163.7,
+       "pct": 64.2,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 5835.3,
+       "realizado": 2214.5,
+       "pct": 37.95,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 417000.0,
+      "realizado": 226489.6,
+      "pct": 54.31
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 5,
+    "refrigerantes": {
+     "meta": 777000.0,
+     "realizado": 604672.4,
+     "pct": 77.82
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 12,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.RI.1",
+    "SV.RI.2",
+    "SV.RI.3",
+    "SV.UR.1",
+    "SV.UR.2",
+    "SV.UR.3"
+   ]
+  },
+  {
+   "id": "GU_PO",
+   "nome": "Gurupi / Porangatu",
+   "canal": null,
+   "cargo": "gc",
+   "sv": null,
+   "gc": "GU_PO",
+   "meses": {
+    "202611": {
+     "pilares": {
+      "sabores": {
+       "meta": 68943.1,
+       "realizado": 67329.7,
+       "pct": 97.66,
+       "pontos": 2,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 25262.4,
+       "realizado": 21582.3,
+       "pct": 85.43,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 24332.5,
+       "realizado": 17777.6,
+       "pct": 73.06,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2459.4,
+       "realizado": 2641.0,
+       "pct": 107.39,
+       "pontos": 5,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 3667.0,
+       "realizado": 2635.8,
+       "pct": 71.88,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 283000.0,
+      "realizado": 267170.2,
+      "pct": 94.41
+     },
+     "pontos_pilares": 7,
+     "pontos_confrontos": 0,
+     "pontos": 7
+    },
+    "202612": {
+     "pilares": {
+      "sabores": {
+       "meta": 80719.7,
+       "realizado": 48320.7,
+       "pct": 59.86,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "retornaveis": {
+       "meta": 27665.0,
+       "realizado": 15209.7,
+       "pct": 54.98,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "sucos": {
+       "meta": 26215.0,
+       "realizado": 11756.5,
+       "pct": 44.85,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "powerade": {
+       "meta": 2810.7,
+       "realizado": 1745.6,
+       "pct": 62.11,
+       "pontos": 0,
+       "situacao": "ok"
+      },
+      "aperitivos": {
+       "meta": 4250.3,
+       "realizado": 1676.4,
+       "pct": 39.44,
+       "pontos": 0,
+       "situacao": "ok"
+      }
+     },
+     "refrigerantes": {
+      "meta": 331000.0,
+      "realizado": 175330.6,
+      "pct": 52.97
+     },
+     "pontos_pilares": 0,
+     "pontos_confrontos": 0,
+     "pontos": 0
+    }
+   },
+   "acumulado": {
+    "pontos": 7,
+    "refrigerantes": {
+     "meta": 614000.0,
+     "realizado": 442500.8,
+     "pct": 72.07
+    },
+    "gatilho_pontos": false,
+    "gatilho_volume": false,
+    "elegivel": false,
+    "acompanhante": false
+   },
+   "ranking": {
+    "posicao": 11,
+    "posicao_oficial": null,
+    "premio": null
+   },
+   "supervisores": [
+    "SV.GU.1",
+    "SV.GU.2",
+    "SV.PO.1",
+    "SV.PO.2"
+   ]
+  }
+ ]
+}

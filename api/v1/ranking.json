@@ -1,0 +1,3192 @@
+{
+ "atualizado_em": "2026-12-18T13:18:48-03:00",
+ "gc": [
+  {
+   "posicao": 1,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "G2",
+   "nome": "Goiânia 02"
+  },
+  {
+   "posicao": 2,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "IT_MO",
+   "nome": "Itumbiara / Morrinhos"
+  },
+  {
+   "posicao": 3,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "AT",
+   "nome": "Atacados"
+  },
+  {
+   "posicao": 4,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "G3",
+   "nome": "Goiânia 03"
+  },
+  {
+   "posicao": 5,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "PA_DI",
+   "nome": "Palmas / Dianópolis"
+  },
+  {
+   "posicao": 6,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "RV",
+   "nome": "Rio Verde"
+  },
+  {
+   "posicao": 7,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SL",
+   "nome": "São Luís"
+  },
+  {
+   "posicao": 8,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "AN",
+   "nome": "Anápolis"
+  },
+  {
+   "posicao": 9,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "G1",
+   "nome": "Goiânia 01"
+  },
+  {
+   "posicao": 10,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "AP",
+   "nome": "Aparecida"
+  },
+  {
+   "posicao": 11,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "GU_PO",
+   "nome": "Gurupi / Porangatu"
+  },
+  {
+   "posicao": 12,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "UR_RI",
+   "nome": "Uruaçu / Rialma"
+  }
+ ],
+ "sv_mista": [
+  {
+   "posicao": 1,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.MO.2",
+   "nome": "Kayo Hikson Alves Peixoto"
+  },
+  {
+   "posicao": 2,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.IT.2",
+   "nome": "Arthur Orlando De Oliveira"
+  },
+  {
+   "posicao": 3,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.IT.1",
+   "nome": "Macyla Lucia Zuquete Guedes"
+  },
+  {
+   "posicao": 4,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AN.2",
+   "nome": "Lailson Das Neves Campos"
+  },
+  {
+   "posicao": 5,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AP.2",
+   "nome": "Marcelo Lucio Da Silva"
+  },
+  {
+   "posicao": 6,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.PA.2",
+   "nome": "Marcos Jorgan Santos De Andrad"
+  },
+  {
+   "posicao": 7,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G2.2",
+   "nome": "Edenival Paulo De Almeida Junior"
+  },
+  {
+   "posicao": 8,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.PA.1",
+   "nome": "Rhay Junival Feitosa Dos Santo"
+  },
+  {
+   "posicao": 9,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.PA.3",
+   "nome": "Walmys Aires Cardoso"
+  },
+  {
+   "posicao": 10,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G2.1",
+   "nome": "Valdecir Mariano Vieira"
+  },
+  {
+   "posicao": 11,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.RV.2",
+   "nome": "Joflanio Alex De Freitas Perei"
+  },
+  {
+   "posicao": 12,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.SL.2",
+   "nome": "Guilherme Vieira Barbosa"
+  },
+  {
+   "posicao": 13,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.GU.1",
+   "nome": "Julimar Leite Borges"
+  },
+  {
+   "posicao": 14,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AP.3",
+   "nome": "Cicero Pereira De Melo Junior"
+  },
+  {
+   "posicao": 15,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.UR.1",
+   "nome": "Thiago Henrique Aparecido Mend"
+  },
+  {
+   "posicao": 16,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G3.2",
+   "nome": "Joao Felipe Francisco Da Silva"
+  },
+  {
+   "posicao": 17,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G3.1",
+   "nome": "Claudenice Freitas Da Silva"
+  },
+  {
+   "posicao": 18,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.SL.1",
+   "nome": "Luismar Junior"
+  },
+  {
+   "posicao": 19,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.PO.1",
+   "nome": "William Ferreira Rosa"
+  },
+  {
+   "posicao": 20,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.MO.1",
+   "nome": "Phablo Ruan Ribeiro Silva"
+  },
+  {
+   "posicao": 21,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AN.3",
+   "nome": "Gustavo De Olvieira Vasconcelo"
+  },
+  {
+   "posicao": 22,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G1.1",
+   "nome": "Warley Rodrigues Da Mota"
+  },
+  {
+   "posicao": 23,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.RV.1",
+   "nome": "Juliano Moreira Borges"
+  },
+  {
+   "posicao": 24,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.DI.1",
+   "nome": "Edson Pereira Dos Santos"
+  },
+  {
+   "posicao": 25,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.GU.2",
+   "nome": "Vald Fernando De Oliveira Mora"
+  },
+  {
+   "posicao": 26,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.RI.1",
+   "nome": "Felippe Ferreira Pedroso Trind"
+  },
+  {
+   "posicao": 27,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.RI.2",
+   "nome": "Adriana Talita Bastos Garcia"
+  },
+  {
+   "posicao": 28,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G1.2",
+   "nome": "Sergio Alves Da Silva"
+  },
+  {
+   "posicao": 29,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.UR.2",
+   "nome": "Hederlon Marques Dias"
+  }
+ ],
+ "sv_segmentada": [
+  {
+   "posicao": 1,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G2.3",
+   "nome": "Mateus Henrique Ferreira Da Si"
+  },
+  {
+   "posicao": 2,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AT.1",
+   "nome": "Verlane Rodrigues Da Costa"
+  },
+  {
+   "posicao": 3,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AT.2",
+   "nome": "Cosmo Matias Dos Santos"
+  },
+  {
+   "posicao": 4,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.G1.3",
+   "nome": "Larissa Cristine Correia Gonca"
+  },
+  {
+   "posicao": 5,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AN.1",
+   "nome": "Thiago Henrique De Souza Silva"
+  },
+  {
+   "posicao": 6,
+   "posicao_oficial": null,
+   "premio": null,
+   "id": "SV.AP.1",
+   "nome": "Samir Daniel De Oliveira Silva"
+  }
+ ],
+ "consultor_mista": {
+  "202611": [
+   {
+    "posicao": 1,
+    "posicao_oficial": 1,
+    "premio": "Produtos (valor a definir)",
+    "id": "P21",
+    "nome": "Fabricio Ribeiro Cavalcante"
+   },
+   {
+    "posicao": 2,
+    "posicao_oficial": 2,
+    "premio": "Produtos (valor a definir)",
+    "id": "224",
+    "nome": "Kiminny Lorrany Dos Santos Tavares"
+   },
+   {
+    "posicao": 3,
+    "posicao_oficial": 3,
+    "premio": "Produtos (valor a definir)",
+    "id": "P12",
+    "nome": "Paulo Afonso Lopes De Matos"
+   },
+   {
+    "posicao": 4,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P22",
+    "nome": "Gismar Gregorio Pires De Souza"
+   },
+   {
+    "posicao": 5,
+    "posicao_oficial": 4,
+    "premio": "Produtos (valor a definir)",
+    "id": "I24",
+    "nome": "Murilo Henrique Barbosa Do Prado"
+   },
+   {
+    "posicao": 6,
+    "posicao_oficial": 5,
+    "premio": "Produtos (valor a definir)",
+    "id": "531",
+    "nome": "Diego Martins Da Silva"
+   },
+   {
+    "posicao": 7,
+    "posicao_oficial": 6,
+    "premio": "Produtos (valor a definir)",
+    "id": "523",
+    "nome": "Lucas De Carvalho Raimundo"
+   },
+   {
+    "posicao": 8,
+    "posicao_oficial": 7,
+    "premio": "Produtos (valor a definir)",
+    "id": "I11",
+    "nome": "Daniel De Lima Camargos"
+   },
+   {
+    "posicao": 9,
+    "posicao_oficial": 8,
+    "premio": "Produtos (valor a definir)",
+    "id": "R24",
+    "nome": "Jhonattan Miguel De Freitas Silva"
+   },
+   {
+    "posicao": 10,
+    "posicao_oficial": 9,
+    "premio": "Produtos (valor a definir)",
+    "id": "P36",
+    "nome": "Jose Tavares Da Silva"
+   },
+   {
+    "posicao": 11,
+    "posicao_oficial": 10,
+    "premio": "Produtos (valor a definir)",
+    "id": "G12",
+    "nome": "Jose Sarney Lima Silva"
+   },
+   {
+    "posicao": 12,
+    "posicao_oficial": 11,
+    "premio": "Produtos (valor a definir)",
+    "id": "I25",
+    "nome": "Rafael Rodrigues Vieira"
+   },
+   {
+    "posicao": 13,
+    "posicao_oficial": 12,
+    "premio": "Produtos (valor a definir)",
+    "id": "524",
+    "nome": "Paula De Moraes Cardoso"
+   },
+   {
+    "posicao": 14,
+    "posicao_oficial": 13,
+    "premio": "Produtos (valor a definir)",
+    "id": "S11",
+    "nome": "Alencio Vieira De Souza Neto"
+   },
+   {
+    "posicao": 15,
+    "posicao_oficial": 14,
+    "premio": "Produtos (valor a definir)",
+    "id": "R23",
+    "nome": "Francisco Constantino Da Silva Junior"
+   },
+   {
+    "posicao": 16,
+    "posicao_oficial": 15,
+    "premio": "Produtos (valor a definir)",
+    "id": "G16",
+    "nome": "Victor Pereira Soares"
+   },
+   {
+    "posicao": 17,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P15",
+    "nome": "Ulisses Da Silva Barbosa"
+   },
+   {
+    "posicao": 18,
+    "posicao_oficial": 16,
+    "premio": "Produtos (valor a definir)",
+    "id": "M23",
+    "nome": "Wesley Bauer Sebestyen"
+   },
+   {
+    "posicao": 19,
+    "posicao_oficial": 17,
+    "premio": "Produtos (valor a definir)",
+    "id": "M21",
+    "nome": "Antonio Elton Carvalho De Sousa"
+   },
+   {
+    "posicao": 20,
+    "posicao_oficial": 18,
+    "premio": "Produtos (valor a definir)",
+    "id": "521",
+    "nome": "Brandon Marques Da Costa Silva"
+   },
+   {
+    "posicao": 21,
+    "posicao_oficial": 19,
+    "premio": "Produtos (valor a definir)",
+    "id": "125",
+    "nome": "Maycon Neres"
+   },
+   {
+    "posicao": 22,
+    "posicao_oficial": 20,
+    "premio": "Produtos (valor a definir)",
+    "id": "I15",
+    "nome": "Leandro Tavares Augusto"
+   },
+   {
+    "posicao": 23,
+    "posicao_oficial": 21,
+    "premio": "Produtos (valor a definir)",
+    "id": "S12",
+    "nome": "Jean Carlos De Oliveira"
+   },
+   {
+    "posicao": 24,
+    "posicao_oficial": 22,
+    "premio": "Produtos (valor a definir)",
+    "id": "G26",
+    "nome": "Lucas Silva Lima"
+   },
+   {
+    "posicao": 25,
+    "posicao_oficial": 23,
+    "premio": "Produtos (valor a definir)",
+    "id": "A21",
+    "nome": "Christian Marconi Moura"
+   },
+   {
+    "posicao": 26,
+    "posicao_oficial": 24,
+    "premio": "Produtos (valor a definir)",
+    "id": "R22",
+    "nome": "Weslei Da Silva Pereira"
+   },
+   {
+    "posicao": 27,
+    "posicao_oficial": 25,
+    "premio": "Produtos (valor a definir)",
+    "id": "P25",
+    "nome": "Jaldon Abreu Batista"
+   },
+   {
+    "posicao": 28,
+    "posicao_oficial": 26,
+    "premio": "Produtos (valor a definir)",
+    "id": "G15",
+    "nome": "Diego Rodrigues Cavalcante"
+   },
+   {
+    "posicao": 29,
+    "posicao_oficial": 27,
+    "premio": "Produtos (valor a definir)",
+    "id": "U23",
+    "nome": "Leonardo Dos Santos Lopes"
+   },
+   {
+    "posicao": 30,
+    "posicao_oficial": 28,
+    "premio": "Produtos (valor a definir)",
+    "id": "R21",
+    "nome": "Cristiano Silverio Souza"
+   },
+   {
+    "posicao": 31,
+    "posicao_oficial": 29,
+    "premio": "Produtos (valor a definir)",
+    "id": "G14",
+    "nome": "Marcos Antonio Santos Lima"
+   },
+   {
+    "posicao": 32,
+    "posicao_oficial": 30,
+    "premio": "Produtos (valor a definir)",
+    "id": "P31",
+    "nome": "Ricardo Miranda Reis"
+   },
+   {
+    "posicao": 33,
+    "posicao_oficial": 31,
+    "premio": "Produtos (valor a definir)",
+    "id": "P27",
+    "nome": "Cledson Siqueira Gloria"
+   },
+   {
+    "posicao": 34,
+    "posicao_oficial": 32,
+    "premio": "Produtos (valor a definir)",
+    "id": "P23",
+    "nome": "Jose Adao Dias Da Silva"
+   },
+   {
+    "posicao": 35,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I12",
+    "nome": "Alexandre Bianchine"
+   },
+   {
+    "posicao": 36,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P13",
+    "nome": "Rafael Oliveira Santos"
+   },
+   {
+    "posicao": 37,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P24",
+    "nome": "Jaider Lucas Borges Lima"
+   },
+   {
+    "posicao": 38,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A14",
+    "nome": "Renato Pires Da Silva"
+   },
+   {
+    "posicao": 39,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R26",
+    "nome": "Elyane Ribeiro Duarte"
+   },
+   {
+    "posicao": 40,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "216",
+    "nome": "Laysa Vitoria Neves Da Silva"
+   },
+   {
+    "posicao": 41,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C21",
+    "nome": "Felipe Morais Sobrinho"
+   },
+   {
+    "posicao": 42,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "522",
+    "nome": "Wellington Alves Da Silva"
+   },
+   {
+    "posicao": 43,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M22",
+    "nome": "Pablo Henrique Lourenco Morais"
+   },
+   {
+    "posicao": 44,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I14",
+    "nome": "Gabriel Tosta Silva"
+   },
+   {
+    "posicao": 45,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A31",
+    "nome": "Jackson Paulo Souza Martins"
+   },
+   {
+    "posicao": 46,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O13",
+    "nome": "Ruan Filipe Pereira Da Silva"
+   },
+   {
+    "posicao": 47,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S13",
+    "nome": "Jose Carlos De Souza Cunha"
+   },
+   {
+    "posicao": 48,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R13",
+    "nome": "Bruno Ricardo Nunes Cardoso"
+   },
+   {
+    "posicao": 49,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O17",
+    "nome": "Paulo Henrique Alves Magalhaes Do Vale"
+   },
+   {
+    "posicao": 50,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A13",
+    "nome": "Vinicius Santana Rodrigues"
+   },
+   {
+    "posicao": 51,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I21",
+    "nome": "Guilherme Silva Procopio"
+   },
+   {
+    "posicao": 52,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I16",
+    "nome": "Josiel Da Silva Santos"
+   },
+   {
+    "posicao": 53,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M15",
+    "nome": "Thiago Dias De Barros"
+   },
+   {
+    "posicao": 54,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "215",
+    "nome": "Josiel Leite Silva"
+   },
+   {
+    "posicao": 55,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P33",
+    "nome": "Carlos Danyel Araujo Lima"
+   },
+   {
+    "posicao": 56,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U11",
+    "nome": "Walison Fontes Dos Santos"
+   },
+   {
+    "posicao": 57,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R25",
+    "nome": "Mateus Henrique Guerra Lopes"
+   },
+   {
+    "posicao": 58,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "221",
+    "nome": "Bruno Araujo Teixeira De Brito"
+   },
+   {
+    "posicao": 59,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M25",
+    "nome": "Raysa Rodrigues Coelho"
+   },
+   {
+    "posicao": 60,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "525",
+    "nome": "Sebastiao Luis Da Silva"
+   },
+   {
+    "posicao": 61,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S15",
+    "nome": "Vitor Nascimento Souza"
+   },
+   {
+    "posicao": 62,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A27",
+    "nome": "Davi Luis Ferreira Da Silva"
+   },
+   {
+    "posicao": 63,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U24",
+    "nome": "Antonione Silva Batista"
+   },
+   {
+    "posicao": 64,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S23",
+    "nome": "Lourivan Silva Lima Filho"
+   },
+   {
+    "posicao": 65,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G17",
+    "nome": "Jose Victor Alves Lima"
+   },
+   {
+    "posicao": 66,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M13",
+    "nome": "Francismar Ferreira Gomes"
+   },
+   {
+    "posicao": 67,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M11",
+    "nome": "Paulo Alves De Morais Junior"
+   },
+   {
+    "posicao": 68,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D14",
+    "nome": "Lucas Alves Ribeiro"
+   },
+   {
+    "posicao": 69,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S22",
+    "nome": "Joao Paulo Alvino Neto"
+   },
+   {
+    "posicao": 70,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G13",
+    "nome": "Renato Neres De Brito"
+   },
+   {
+    "posicao": 71,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S14",
+    "nome": "Pedro Henrique Sousa Santana Ferreira"
+   },
+   {
+    "posicao": 72,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "536",
+    "nome": "Derivaldo Lopes De Souza"
+   },
+   {
+    "posicao": 73,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A22",
+    "nome": "Weverson Daniel De Oliveira Sa"
+   },
+   {
+    "posicao": 74,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R12",
+    "nome": "Barbara Alves Pereira"
+   },
+   {
+    "posicao": 75,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D13",
+    "nome": "Wagner Cardoso Dos Santos"
+   },
+   {
+    "posicao": 76,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G22",
+    "nome": "Dhyonatan Gomes De Oliveira"
+   },
+   {
+    "posicao": 77,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I23",
+    "nome": "Wesley Santos Lopes"
+   },
+   {
+    "posicao": 78,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D11",
+    "nome": "Andre Pereira Lima Oliveira"
+   },
+   {
+    "posicao": 79,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G23",
+    "nome": "Mateus Sales De Castilho"
+   },
+   {
+    "posicao": 80,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P32",
+    "nome": "Paulo Alberto Martins"
+   },
+   {
+    "posicao": 81,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O15",
+    "nome": "Marcelo Carvalho Domingos Junior"
+   },
+   {
+    "posicao": 82,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C22",
+    "nome": "Cristiano Rodrigues De Oliveir"
+   },
+   {
+    "posicao": 83,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A23",
+    "nome": "Lucas Reis Rocha"
+   },
+   {
+    "posicao": 84,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "535",
+    "nome": "Luiz Henrique Canedo Vila Verd"
+   },
+   {
+    "posicao": 85,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "324",
+    "nome": "Francielma Rodrigues De Sousa"
+   },
+   {
+    "posicao": 86,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "223",
+    "nome": "Olivio Rodrigues Neto Crispim"
+   },
+   {
+    "posicao": 87,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I13",
+    "nome": "Jefferson Patrick Silva Carvalho"
+   },
+   {
+    "posicao": 88,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "212",
+    "nome": "Vinicius Ramos Rodrigues"
+   },
+   {
+    "posicao": 89,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C16",
+    "nome": "Fellipe Gabriel Silva Reis"
+   },
+   {
+    "posicao": 90,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "115",
+    "nome": "Gustavo Santos Rocha"
+   },
+   {
+    "posicao": 91,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S21",
+    "nome": "Ariston Vieira De Souza Junior"
+   },
+   {
+    "posicao": 92,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O16",
+    "nome": "Bleno Ribeiro Dos Santos Lima"
+   },
+   {
+    "posicao": 93,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M14",
+    "nome": "Kamila Gomes Pereira"
+   },
+   {
+    "posicao": 94,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "528",
+    "nome": "Johnatan Fernandes Santos"
+   },
+   {
+    "posicao": 95,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O14",
+    "nome": "Weber Jose Gomes De Alencar"
+   },
+   {
+    "posicao": 96,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C11",
+    "nome": "Luis Henrique Rodrigues De Camargo"
+   },
+   {
+    "posicao": 97,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O18",
+    "nome": "Johnathan Gomes Dos Santos"
+   },
+   {
+    "posicao": 98,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "225",
+    "nome": "Salaan Gabriel De Oliveira Cru"
+   },
+   {
+    "posicao": 99,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "217",
+    "nome": "Jailson Moreira De Moraes"
+   },
+   {
+    "posicao": 100,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P34",
+    "nome": "Charles Cordeiro Dos Santos"
+   },
+   {
+    "posicao": 101,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I22",
+    "nome": "Marcelo Antonio De Carvalho"
+   },
+   {
+    "posicao": 102,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "213",
+    "nome": "Roberson Faria Fernandes"
+   },
+   {
+    "posicao": 103,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A15",
+    "nome": "Joao Victor Alexandre Peixoto"
+   },
+   {
+    "posicao": 104,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C14",
+    "nome": "Gean Carlos Rodrigues"
+   },
+   {
+    "posicao": 105,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C15",
+    "nome": "Jales Jose Da Silva"
+   },
+   {
+    "posicao": 106,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U12",
+    "nome": "Willian Ramon Silva"
+   },
+   {
+    "posicao": 107,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S24",
+    "nome": "Maykel Bernandes De Souza"
+   },
+   {
+    "posicao": 108,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C12",
+    "nome": "Paulo Henrique Fonseca Ribeiro"
+   },
+   {
+    "posicao": 109,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "526",
+    "nome": "Lailson Dos Santos Silva"
+   },
+   {
+    "posicao": 110,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S16",
+    "nome": "Igor Fernando Camilo Santana"
+   },
+   {
+    "posicao": 111,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "122",
+    "nome": "Misael Pereira Nunes"
+   },
+   {
+    "posicao": 112,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "533",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 113,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M24",
+    "nome": "Joao Paulo De Oliveira Morais"
+   },
+   {
+    "posicao": 114,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "532",
+    "nome": "Laydiane Francielle Rodrigues Sousa"
+   },
+   {
+    "posicao": 115,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "527",
+    "nome": "Joao Roberto Soares Dos Passos"
+   },
+   {
+    "posicao": 116,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R15",
+    "nome": "Fernanda Christhina Rodrigues Mendes"
+   },
+   {
+    "posicao": 117,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A25",
+    "nome": "Ricardo Teixeira Rocha"
+   },
+   {
+    "posicao": 118,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "315",
+    "nome": "Wellyson Douglas Jesus Nascimento"
+   },
+   {
+    "posicao": 119,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P35",
+    "nome": "Danillo Pereira Ribeiro"
+   },
+   {
+    "posicao": 120,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D15",
+    "nome": "Gislei Melo Dos Santos"
+   },
+   {
+    "posicao": 121,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "534",
+    "nome": "Luciano Sigueira"
+   },
+   {
+    "posicao": 122,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C26",
+    "nome": "Gesimar Roque Monteiro"
+   },
+   {
+    "posicao": 123,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A34",
+    "nome": "Istael De Almeida Barbosa"
+   },
+   {
+    "posicao": 124,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O12",
+    "nome": "Fernando Dias De Souza"
+   },
+   {
+    "posicao": 125,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O11",
+    "nome": "Cristiano Vieira Borges"
+   },
+   {
+    "posicao": 126,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C13",
+    "nome": "Haniel Carlos De Souza"
+   },
+   {
+    "posicao": 127,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "316",
+    "nome": "Marcos Vinicius Coelho Souza"
+   },
+   {
+    "posicao": 128,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A26",
+    "nome": "Keverson Antonio De Souza Siqueira"
+   },
+   {
+    "posicao": 129,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P14",
+    "nome": "Reginaldo Martins Soares"
+   },
+   {
+    "posicao": 130,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "312",
+    "nome": "Emanuelly Dos Santos Carvalho"
+   },
+   {
+    "posicao": 131,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "114",
+    "nome": "Emerson Gomide Belchior"
+   },
+   {
+    "posicao": 132,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R14",
+    "nome": "Joao Gabriel De Jesus Lima"
+   },
+   {
+    "posicao": 133,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U22",
+    "nome": "Fernando Henrique Soares Silva"
+   },
+   {
+    "posicao": 134,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M26",
+    "nome": "Gislaina Rodrigues Vicente"
+   },
+   {
+    "posicao": 135,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A36",
+    "nome": "Willian Campos Costa Junior"
+   },
+   {
+    "posicao": 136,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A37",
+    "nome": "Matheus Moreira Alves Barbosa"
+   },
+   {
+    "posicao": 137,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A24",
+    "nome": "Josef Soares De Araujo"
+   },
+   {
+    "posicao": 138,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C23",
+    "nome": "Guilherme Henrique Souza Reis"
+   },
+   {
+    "posicao": 139,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M12",
+    "nome": "Wisney Rodrigues Costa"
+   },
+   {
+    "posicao": 140,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "117",
+    "nome": "Paulo Cesar Rodrigues Lopes"
+   },
+   {
+    "posicao": 141,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "214",
+    "nome": "Julio Cesar Goncalves De Paula"
+   },
+   {
+    "posicao": 142,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "112",
+    "nome": "Davi Vieira De Almeida"
+   },
+   {
+    "posicao": 143,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G21",
+    "nome": "Alex Martinho De Sousa Coelho"
+   },
+   {
+    "posicao": 144,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U14",
+    "nome": "Alex Junio Martins Filho"
+   },
+   {
+    "posicao": 145,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "323",
+    "nome": "Charles Martins Ferraz"
+   },
+   {
+    "posicao": 146,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "121",
+    "nome": "Ellison Dias Dos Santos"
+   },
+   {
+    "posicao": 147,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "126",
+    "nome": "Reinaldo Rosa Cruz"
+   },
+   {
+    "posicao": 148,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "321",
+    "nome": "Werick Victor Timoteu De Alencar"
+   },
+   {
+    "posicao": 149,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A33",
+    "nome": "Sidney Cordeiro Chagas"
+   },
+   {
+    "posicao": 150,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D12",
+    "nome": "Italo Lopes Bispo"
+   },
+   {
+    "posicao": 151,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "311",
+    "nome": "Edmar Rosa Vieira"
+   },
+   {
+    "posicao": 152,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G24",
+    "nome": "Rayrek Barbosa Alves"
+   },
+   {
+    "posicao": 153,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "211",
+    "nome": "Thiago Pinheiro De Souza"
+   },
+   {
+    "posicao": 154,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "537",
+    "nome": "Ezequiel Monteiro De Oliveira"
+   },
+   {
+    "posicao": 155,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U25",
+    "nome": "Laecio Lopes Ferreira"
+   },
+   {
+    "posicao": 156,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "124",
+    "nome": "Natasha Suellen Borges Pereira"
+   },
+   {
+    "posicao": 157,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A16",
+    "nome": "Joao Paulo Rezende"
+   },
+   {
+    "posicao": 158,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "322",
+    "nome": "Antonio Marcos Veras Nascimento"
+   },
+   {
+    "posicao": 159,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A32",
+    "nome": "Pedro Henrique Ferreira De Sou"
+   },
+   {
+    "posicao": 160,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C25",
+    "nome": "Paulo Henrique Alves Da Silva"
+   },
+   {
+    "posicao": 161,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "123",
+    "nome": "Wualynson Gomes De Azevedo Aquino"
+   },
+   {
+    "posicao": 162,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "116",
+    "nome": "Deivid Ferreira Lima"
+   },
+   {
+    "posicao": 163,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S25",
+    "nome": "Daniel Andrade De Souza"
+   },
+   {
+    "posicao": 164,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A35",
+    "nome": "Gabriel Gama De Lima"
+   },
+   {
+    "posicao": 165,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "325",
+    "nome": "Reginaldo Alves De Faria"
+   },
+   {
+    "posicao": 166,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C24",
+    "nome": "Jose Elias Goncalves Junior"
+   },
+   {
+    "posicao": 167,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "227",
+    "nome": "Thiago Gonzaga Botelho"
+   },
+   {
+    "posicao": 168,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C27",
+    "nome": "Mateus Morais Camargo"
+   },
+   {
+    "posicao": 169,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U21",
+    "nome": "Henrique Brito Da Silva"
+   },
+   {
+    "posicao": 170,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U13",
+    "nome": "Luiz Fernando Botelho De Novais"
+   },
+   {
+    "posicao": 171,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P26",
+    "nome": "Joao Pedro Cardoso De Souza"
+   },
+   {
+    "posicao": 172,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "222",
+    "nome": "Marcilon Emidio Vaz"
+   },
+   {
+    "posicao": 173,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "226",
+    "nome": "Danyelle De Souza Ledo"
+   },
+   {
+    "posicao": 174,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "127",
+    "nome": "Diogo Paula Mitroviche"
+   },
+   {
+    "posicao": 175,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G25",
+    "nome": "Roniel De Jesus Gomes"
+   },
+   {
+    "posicao": 176,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "313",
+    "nome": "Marcos Vinicius Dos Santos Franco"
+   },
+   {
+    "posicao": 177,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "317",
+    "nome": "Nayan Morais Menezes"
+   },
+   {
+    "posicao": 178,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "314",
+    "nome": "Gabriel Victor Da Silva"
+   },
+   {
+    "posicao": 179,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U15",
+    "nome": "Marco Tulio Barros Da Silva"
+   },
+   {
+    "posicao": 180,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R16",
+    "nome": "Danilo Da Silva Sousa"
+   },
+   {
+    "posicao": 181,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "111",
+    "nome": "Marcos Felipe De Jesus Neves"
+   },
+   {
+    "posicao": 182,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "113",
+    "nome": "Artthur Henrique Alves Neres"
+   }
+  ],
+  "202612": [
+   {
+    "posicao": 1,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "524",
+    "nome": "Paula De Moraes Cardoso"
+   },
+   {
+    "posicao": 2,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "216",
+    "nome": "Laysa Vitoria Neves Da Silva"
+   },
+   {
+    "posicao": 3,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "523",
+    "nome": "Lucas De Carvalho Raimundo"
+   },
+   {
+    "posicao": 4,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A24",
+    "nome": "Josef Soares De Araujo"
+   },
+   {
+    "posicao": 5,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P32",
+    "nome": "Paulo Alberto Martins"
+   },
+   {
+    "posicao": 6,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "526",
+    "nome": "Lailson Dos Santos Silva"
+   },
+   {
+    "posicao": 7,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P31",
+    "nome": "Ricardo Miranda Reis"
+   },
+   {
+    "posicao": 8,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R21",
+    "nome": "Cristiano Silverio Souza"
+   },
+   {
+    "posicao": 9,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "528",
+    "nome": "Johnatan Fernandes Santos"
+   },
+   {
+    "posicao": 10,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "117",
+    "nome": "Paulo Cesar Rodrigues Lopes"
+   },
+   {
+    "posicao": 11,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R14",
+    "nome": "Joao Gabriel De Jesus Lima"
+   },
+   {
+    "posicao": 12,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "125",
+    "nome": "Maycon Neres"
+   },
+   {
+    "posicao": 13,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P15",
+    "nome": "Ulisses Da Silva Barbosa"
+   },
+   {
+    "posicao": 14,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G24",
+    "nome": "Rayrek Barbosa Alves"
+   },
+   {
+    "posicao": 15,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "522",
+    "nome": "Wellington Alves Da Silva"
+   },
+   {
+    "posicao": 16,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R26",
+    "nome": "Elyane Ribeiro Duarte"
+   },
+   {
+    "posicao": 17,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I14",
+    "nome": "Gabriel Tosta Silva"
+   },
+   {
+    "posicao": 18,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "525",
+    "nome": "Sebastiao Luis Da Silva"
+   },
+   {
+    "posicao": 19,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M23",
+    "nome": "Wesley Bauer Sebestyen"
+   },
+   {
+    "posicao": 20,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C23",
+    "nome": "Guilherme Henrique Souza Reis"
+   },
+   {
+    "posicao": 21,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R15",
+    "nome": "Fernanda Christhina Rodrigues Mendes"
+   },
+   {
+    "posicao": 22,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M12",
+    "nome": "Wisney Rodrigues Costa"
+   },
+   {
+    "posicao": 23,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M22",
+    "nome": "Pablo Henrique Lourenco Morais"
+   },
+   {
+    "posicao": 24,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U23",
+    "nome": "Leonardo Dos Santos Lopes"
+   },
+   {
+    "posicao": 25,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P34",
+    "nome": "Charles Cordeiro Dos Santos"
+   },
+   {
+    "posicao": 26,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P12",
+    "nome": "Paulo Afonso Lopes De Matos"
+   },
+   {
+    "posicao": 27,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P23",
+    "nome": "Jose Adao Dias Da Silva"
+   },
+   {
+    "posicao": 28,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P14",
+    "nome": "Reginaldo Martins Soares"
+   },
+   {
+    "posicao": 29,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "537",
+    "nome": "Ezequiel Monteiro De Oliveira"
+   },
+   {
+    "posicao": 30,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "115",
+    "nome": "Gustavo Santos Rocha"
+   },
+   {
+    "posicao": 31,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A14",
+    "nome": "Renato Pires Da Silva"
+   },
+   {
+    "posicao": 32,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "527",
+    "nome": "Joao Roberto Soares Dos Passos"
+   },
+   {
+    "posicao": 33,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M13",
+    "nome": "Francismar Ferreira Gomes"
+   },
+   {
+    "posicao": 34,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C16",
+    "nome": "Fellipe Gabriel Silva Reis"
+   },
+   {
+    "posicao": 35,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "533",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 36,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A13",
+    "nome": "Vinicius Santana Rodrigues"
+   },
+   {
+    "posicao": 37,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G21",
+    "nome": "Alex Martinho De Sousa Coelho"
+   },
+   {
+    "posicao": 38,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A31",
+    "nome": "Jackson Paulo Souza Martins"
+   },
+   {
+    "posicao": 39,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S15",
+    "nome": "Vitor Nascimento Souza"
+   },
+   {
+    "posicao": 40,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R24",
+    "nome": "Jhonattan Miguel De Freitas Silva"
+   },
+   {
+    "posicao": 41,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R12",
+    "nome": "Barbara Alves Pereira"
+   },
+   {
+    "posicao": 42,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P13",
+    "nome": "Rafael Oliveira Santos"
+   },
+   {
+    "posicao": 43,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "535",
+    "nome": "Luiz Henrique Canedo Vila Verd"
+   },
+   {
+    "posicao": 44,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U15",
+    "nome": "Marco Tulio Barros Da Silva"
+   },
+   {
+    "posicao": 45,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "221",
+    "nome": "Bruno Araujo Teixeira De Brito"
+   },
+   {
+    "posicao": 46,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P33",
+    "nome": "Carlos Danyel Araujo Lima"
+   },
+   {
+    "posicao": 47,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M21",
+    "nome": "Antonio Elton Carvalho De Sousa"
+   },
+   {
+    "posicao": 48,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G26",
+    "nome": "Lucas Silva Lima"
+   },
+   {
+    "posicao": 49,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U25",
+    "nome": "Laecio Lopes Ferreira"
+   },
+   {
+    "posicao": 50,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "112",
+    "nome": "Davi Vieira De Almeida"
+   },
+   {
+    "posicao": 51,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G16",
+    "nome": "Victor Pereira Soares"
+   },
+   {
+    "posicao": 52,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "111",
+    "nome": "Marcos Felipe De Jesus Neves"
+   },
+   {
+    "posicao": 53,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "321",
+    "nome": "Werick Victor Timoteu De Alencar"
+   },
+   {
+    "posicao": 54,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P36",
+    "nome": "Jose Tavares Da Silva"
+   },
+   {
+    "posicao": 55,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G25",
+    "nome": "Roniel De Jesus Gomes"
+   },
+   {
+    "posicao": 56,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U21",
+    "nome": "Henrique Brito Da Silva"
+   },
+   {
+    "posicao": 57,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O13",
+    "nome": "Ruan Filipe Pereira Da Silva"
+   },
+   {
+    "posicao": 58,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U13",
+    "nome": "Luiz Fernando Botelho De Novais"
+   },
+   {
+    "posicao": 59,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G15",
+    "nome": "Diego Rodrigues Cavalcante"
+   },
+   {
+    "posicao": 60,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "322",
+    "nome": "Antonio Marcos Veras Nascimento"
+   },
+   {
+    "posicao": 61,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "114",
+    "nome": "Emerson Gomide Belchior"
+   },
+   {
+    "posicao": 62,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "225",
+    "nome": "Salaan Gabriel De Oliveira Cru"
+   },
+   {
+    "posicao": 63,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D11",
+    "nome": "Andre Pereira Lima Oliveira"
+   },
+   {
+    "posicao": 64,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P24",
+    "nome": "Jaider Lucas Borges Lima"
+   },
+   {
+    "posicao": 65,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A21",
+    "nome": "Christian Marconi Moura"
+   },
+   {
+    "posicao": 66,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M25",
+    "nome": "Raysa Rodrigues Coelho"
+   },
+   {
+    "posicao": 67,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "317",
+    "nome": "Nayan Morais Menezes"
+   },
+   {
+    "posicao": 68,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C11",
+    "nome": "Luis Henrique Rodrigues De Camargo"
+   },
+   {
+    "posicao": 69,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S13",
+    "nome": "Jose Carlos De Souza Cunha"
+   },
+   {
+    "posicao": 70,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A15",
+    "nome": "Joao Victor Alexandre Peixoto"
+   },
+   {
+    "posicao": 71,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M26",
+    "nome": "Gislaina Rodrigues Vicente"
+   },
+   {
+    "posicao": 72,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A16",
+    "nome": "Joao Paulo Rezende"
+   },
+   {
+    "posicao": 73,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "313",
+    "nome": "Marcos Vinicius Dos Santos Franco"
+   },
+   {
+    "posicao": 74,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "211",
+    "nome": "Thiago Pinheiro De Souza"
+   },
+   {
+    "posicao": 75,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U14",
+    "nome": "Alex Junio Martins Filho"
+   },
+   {
+    "posicao": 76,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "224",
+    "nome": "Kiminny Lorrany Dos Santos Tavares"
+   },
+   {
+    "posicao": 77,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P25",
+    "nome": "Jaldon Abreu Batista"
+   },
+   {
+    "posicao": 78,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "227",
+    "nome": "Thiago Gonzaga Botelho"
+   },
+   {
+    "posicao": 79,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G12",
+    "nome": "Jose Sarney Lima Silva"
+   },
+   {
+    "posicao": 80,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D12",
+    "nome": "Italo Lopes Bispo"
+   },
+   {
+    "posicao": 81,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G17",
+    "nome": "Jose Victor Alves Lima"
+   },
+   {
+    "posicao": 82,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "315",
+    "nome": "Wellyson Douglas Jesus Nascimento"
+   },
+   {
+    "posicao": 83,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P22",
+    "nome": "Gismar Gregorio Pires De Souza"
+   },
+   {
+    "posicao": 84,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P21",
+    "nome": "Fabricio Ribeiro Cavalcante"
+   },
+   {
+    "posicao": 85,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I13",
+    "nome": "Jefferson Patrick Silva Carvalho"
+   },
+   {
+    "posicao": 86,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "126",
+    "nome": "Reinaldo Rosa Cruz"
+   },
+   {
+    "posicao": 87,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D15",
+    "nome": "Gislei Melo Dos Santos"
+   },
+   {
+    "posicao": 88,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G13",
+    "nome": "Renato Neres De Brito"
+   },
+   {
+    "posicao": 89,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "531",
+    "nome": "Diego Martins Da Silva"
+   },
+   {
+    "posicao": 90,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "312",
+    "nome": "Emanuelly Dos Santos Carvalho"
+   },
+   {
+    "posicao": 91,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "316",
+    "nome": "Marcos Vinicius Coelho Souza"
+   },
+   {
+    "posicao": 92,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "223",
+    "nome": "Olivio Rodrigues Neto Crispim"
+   },
+   {
+    "posicao": 93,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C15",
+    "nome": "Jales Jose Da Silva"
+   },
+   {
+    "posicao": 94,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C21",
+    "nome": "Felipe Morais Sobrinho"
+   },
+   {
+    "posicao": 95,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C14",
+    "nome": "Gean Carlos Rodrigues"
+   },
+   {
+    "posicao": 96,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A22",
+    "nome": "Weverson Daniel De Oliveira Sa"
+   },
+   {
+    "posicao": 97,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U24",
+    "nome": "Antonione Silva Batista"
+   },
+   {
+    "posicao": 98,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C22",
+    "nome": "Cristiano Rodrigues De Oliveir"
+   },
+   {
+    "posicao": 99,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "314",
+    "nome": "Gabriel Victor Da Silva"
+   },
+   {
+    "posicao": 100,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "124",
+    "nome": "Natasha Suellen Borges Pereira"
+   },
+   {
+    "posicao": 101,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O11",
+    "nome": "Cristiano Vieira Borges"
+   },
+   {
+    "posicao": 102,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "532",
+    "nome": "Laydiane Francielle Rodrigues Sousa"
+   },
+   {
+    "posicao": 103,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C27",
+    "nome": "Mateus Morais Camargo"
+   },
+   {
+    "posicao": 104,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "215",
+    "nome": "Josiel Leite Silva"
+   },
+   {
+    "posicao": 105,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A25",
+    "nome": "Ricardo Teixeira Rocha"
+   },
+   {
+    "posicao": 106,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A27",
+    "nome": "Davi Luis Ferreira Da Silva"
+   },
+   {
+    "posicao": 107,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A34",
+    "nome": "Istael De Almeida Barbosa"
+   },
+   {
+    "posicao": 108,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P35",
+    "nome": "Danillo Pereira Ribeiro"
+   },
+   {
+    "posicao": 109,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "121",
+    "nome": "Ellison Dias Dos Santos"
+   },
+   {
+    "posicao": 110,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "122",
+    "nome": "Misael Pereira Nunes"
+   },
+   {
+    "posicao": 111,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R16",
+    "nome": "Danilo Da Silva Sousa"
+   },
+   {
+    "posicao": 112,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S14",
+    "nome": "Pedro Henrique Sousa Santana Ferreira"
+   },
+   {
+    "posicao": 113,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G23",
+    "nome": "Mateus Sales De Castilho"
+   },
+   {
+    "posicao": 114,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "212",
+    "nome": "Vinicius Ramos Rodrigues"
+   },
+   {
+    "posicao": 115,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P27",
+    "nome": "Cledson Siqueira Gloria"
+   },
+   {
+    "posicao": 116,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "123",
+    "nome": "Wualynson Gomes De Azevedo Aquino"
+   },
+   {
+    "posicao": 117,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D14",
+    "nome": "Lucas Alves Ribeiro"
+   },
+   {
+    "posicao": 118,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "311",
+    "nome": "Edmar Rosa Vieira"
+   },
+   {
+    "posicao": 119,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C24",
+    "nome": "Jose Elias Goncalves Junior"
+   },
+   {
+    "posicao": 120,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "214",
+    "nome": "Julio Cesar Goncalves De Paula"
+   },
+   {
+    "posicao": 121,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "325",
+    "nome": "Reginaldo Alves De Faria"
+   },
+   {
+    "posicao": 122,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S12",
+    "nome": "Jean Carlos De Oliveira"
+   },
+   {
+    "posicao": 123,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I25",
+    "nome": "Rafael Rodrigues Vieira"
+   },
+   {
+    "posicao": 124,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R13",
+    "nome": "Bruno Ricardo Nunes Cardoso"
+   },
+   {
+    "posicao": 125,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O14",
+    "nome": "Weber Jose Gomes De Alencar"
+   },
+   {
+    "posicao": 126,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I22",
+    "nome": "Marcelo Antonio De Carvalho"
+   },
+   {
+    "posicao": 127,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U22",
+    "nome": "Fernando Henrique Soares Silva"
+   },
+   {
+    "posicao": 128,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "217",
+    "nome": "Jailson Moreira De Moraes"
+   },
+   {
+    "posicao": 129,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "324",
+    "nome": "Francielma Rodrigues De Sousa"
+   },
+   {
+    "posicao": 130,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "536",
+    "nome": "Derivaldo Lopes De Souza"
+   },
+   {
+    "posicao": 131,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I16",
+    "nome": "Josiel Da Silva Santos"
+   },
+   {
+    "posicao": 132,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I23",
+    "nome": "Wesley Santos Lopes"
+   },
+   {
+    "posicao": 133,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S24",
+    "nome": "Maykel Bernandes De Souza"
+   },
+   {
+    "posicao": 134,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A23",
+    "nome": "Lucas Reis Rocha"
+   },
+   {
+    "posicao": 135,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C26",
+    "nome": "Gesimar Roque Monteiro"
+   },
+   {
+    "posicao": 136,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M24",
+    "nome": "Joao Paulo De Oliveira Morais"
+   },
+   {
+    "posicao": 137,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "116",
+    "nome": "Deivid Ferreira Lima"
+   },
+   {
+    "posicao": 138,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A36",
+    "nome": "Willian Campos Costa Junior"
+   },
+   {
+    "posicao": 139,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G22",
+    "nome": "Dhyonatan Gomes De Oliveira"
+   },
+   {
+    "posicao": 140,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "534",
+    "nome": "Luciano Sigueira"
+   },
+   {
+    "posicao": 141,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C13",
+    "nome": "Haniel Carlos De Souza"
+   },
+   {
+    "posicao": 142,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "323",
+    "nome": "Charles Martins Ferraz"
+   },
+   {
+    "posicao": 143,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S25",
+    "nome": "Daniel Andrade De Souza"
+   },
+   {
+    "posicao": 144,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G14",
+    "nome": "Marcos Antonio Santos Lima"
+   },
+   {
+    "posicao": 145,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I21",
+    "nome": "Guilherme Silva Procopio"
+   },
+   {
+    "posicao": 146,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U11",
+    "nome": "Walison Fontes Dos Santos"
+   },
+   {
+    "posicao": 147,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O16",
+    "nome": "Bleno Ribeiro Dos Santos Lima"
+   },
+   {
+    "posicao": 148,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "226",
+    "nome": "Danyelle De Souza Ledo"
+   },
+   {
+    "posicao": 149,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O17",
+    "nome": "Paulo Henrique Alves Magalhaes Do Vale"
+   },
+   {
+    "posicao": 150,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "D13",
+    "nome": "Wagner Cardoso Dos Santos"
+   },
+   {
+    "posicao": 151,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I11",
+    "nome": "Daniel De Lima Camargos"
+   },
+   {
+    "posicao": 152,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C25",
+    "nome": "Paulo Henrique Alves Da Silva"
+   },
+   {
+    "posicao": 153,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I24",
+    "nome": "Murilo Henrique Barbosa Do Prado"
+   },
+   {
+    "posicao": 154,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "213",
+    "nome": "Roberson Faria Fernandes"
+   },
+   {
+    "posicao": 155,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A37",
+    "nome": "Matheus Moreira Alves Barbosa"
+   },
+   {
+    "posicao": 156,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "C12",
+    "nome": "Paulo Henrique Fonseca Ribeiro"
+   },
+   {
+    "posicao": 157,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A32",
+    "nome": "Pedro Henrique Ferreira De Sou"
+   },
+   {
+    "posicao": 158,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R22",
+    "nome": "Weslei Da Silva Pereira"
+   },
+   {
+    "posicao": 159,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "U12",
+    "nome": "Willian Ramon Silva"
+   },
+   {
+    "posicao": 160,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S16",
+    "nome": "Igor Fernando Camilo Santana"
+   },
+   {
+    "posicao": 161,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P26",
+    "nome": "Joao Pedro Cardoso De Souza"
+   },
+   {
+    "posicao": 162,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M14",
+    "nome": "Kamila Gomes Pereira"
+   },
+   {
+    "posicao": 163,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O18",
+    "nome": "Johnathan Gomes Dos Santos"
+   },
+   {
+    "posicao": 164,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O12",
+    "nome": "Fernando Dias De Souza"
+   },
+   {
+    "posicao": 165,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S21",
+    "nome": "Ariston Vieira De Souza Junior"
+   },
+   {
+    "posicao": 166,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I15",
+    "nome": "Leandro Tavares Augusto"
+   },
+   {
+    "posicao": 167,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "O15",
+    "nome": "Marcelo Carvalho Domingos Junior"
+   },
+   {
+    "posicao": 168,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A33",
+    "nome": "Sidney Cordeiro Chagas"
+   },
+   {
+    "posicao": 169,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "222",
+    "nome": "Marcilon Emidio Vaz"
+   },
+   {
+    "posicao": 170,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M15",
+    "nome": "Thiago Dias De Barros"
+   },
+   {
+    "posicao": 171,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "521",
+    "nome": "Brandon Marques Da Costa Silva"
+   },
+   {
+    "posicao": 172,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R25",
+    "nome": "Mateus Henrique Guerra Lopes"
+   },
+   {
+    "posicao": 173,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "113",
+    "nome": "Artthur Henrique Alves Neres"
+   },
+   {
+    "posicao": 174,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S23",
+    "nome": "Lourivan Silva Lima Filho"
+   },
+   {
+    "posicao": 175,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "127",
+    "nome": "Diogo Paula Mitroviche"
+   },
+   {
+    "posicao": 176,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A26",
+    "nome": "Keverson Antonio De Souza Siqueira"
+   },
+   {
+    "posicao": 177,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S11",
+    "nome": "Alencio Vieira De Souza Neto"
+   },
+   {
+    "posicao": 178,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "S22",
+    "nome": "Joao Paulo Alvino Neto"
+   },
+   {
+    "posicao": 179,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "M11",
+    "nome": "Paulo Alves De Morais Junior"
+   },
+   {
+    "posicao": 180,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A35",
+    "nome": "Gabriel Gama De Lima"
+   },
+   {
+    "posicao": 181,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R23",
+    "nome": "Francisco Constantino Da Silva Junior"
+   },
+   {
+    "posicao": 182,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I12",
+    "nome": "Alexandre Bianchine"
+   }
+  ]
+ },
+ "consultor_segmentada": {
+  "202611": [
+   {
+    "posicao": 1,
+    "posicao_oficial": 1,
+    "premio": "Produtos (valor a definir)",
+    "id": "231",
+    "nome": "Kleber Ferreira De Sousa"
+   },
+   {
+    "posicao": 2,
+    "posicao_oficial": 2,
+    "premio": "Produtos (valor a definir)",
+    "id": "234",
+    "nome": "Webson Santos Dos Reis"
+   },
+   {
+    "posicao": 3,
+    "posicao_oficial": 3,
+    "premio": "Produtos (valor a definir)",
+    "id": "421",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 4,
+    "posicao_oficial": 4,
+    "premio": "Produtos (valor a definir)",
+    "id": "233",
+    "nome": "Evellyn Souza Aguiar Da Silva"
+   },
+   {
+    "posicao": 5,
+    "posicao_oficial": 5,
+    "premio": "Produtos (valor a definir)",
+    "id": "514",
+    "nome": "Joao Gabriel Machado Lobo"
+   },
+   {
+    "posicao": 6,
+    "posicao_oficial": 6,
+    "premio": "Produtos (valor a definir)",
+    "id": "411",
+    "nome": "Gabriel Nascimento Silva Vidal"
+   },
+   {
+    "posicao": 7,
+    "posicao_oficial": 7,
+    "premio": "Produtos (valor a definir)",
+    "id": "131",
+    "nome": "Felipe Ferreira Vieira"
+   },
+   {
+    "posicao": 8,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "232",
+    "nome": "Maikylla Adrielly Alves Martins"
+   },
+   {
+    "posicao": 9,
+    "posicao_oficial": 8,
+    "premio": "Produtos (valor a definir)",
+    "id": "P11",
+    "nome": "Isaias Menes Da Silva"
+   },
+   {
+    "posicao": 10,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "515",
+    "nome": "Marcos Antonio Da Silva"
+   },
+   {
+    "posicao": 11,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "133",
+    "nome": "Yasmin Marinho Ribeiro"
+   },
+   {
+    "posicao": 12,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A12",
+    "nome": "Jefferson Lima Da Silva"
+   },
+   {
+    "posicao": 13,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A11",
+    "nome": "Sebastiao Sardinha De Siqueira"
+   },
+   {
+    "posicao": 14,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I19",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 15,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "512",
+    "nome": "Andreson Silva De Jesus"
+   },
+   {
+    "posicao": 16,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "513",
+    "nome": "Kleber Fernandes Ferreira"
+   },
+   {
+    "posicao": 17,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "132",
+    "nome": "Evelyn Santos Duarte"
+   },
+   {
+    "posicao": 18,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G11",
+    "nome": "Milena Lima Campos"
+   },
+   {
+    "posicao": 19,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "511",
+    "nome": "Rafael Paraizo Da Silva"
+   },
+   {
+    "posicao": 20,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R11",
+    "nome": "Felype Alves De Sousa"
+   },
+   {
+    "posicao": 21,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "T35",
+    "nome": "Cokenet I"
+   }
+  ],
+  "202612": [
+   {
+    "posicao": 1,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "T35",
+    "nome": "Cokenet I"
+   },
+   {
+    "posicao": 2,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "233",
+    "nome": "Evellyn Souza Aguiar Da Silva"
+   },
+   {
+    "posicao": 3,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "232",
+    "nome": "Maikylla Adrielly Alves Martins"
+   },
+   {
+    "posicao": 4,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "514",
+    "nome": "Joao Gabriel Machado Lobo"
+   },
+   {
+    "posicao": 5,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A11",
+    "nome": "Sebastiao Sardinha De Siqueira"
+   },
+   {
+    "posicao": 6,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "515",
+    "nome": "Marcos Antonio Da Silva"
+   },
+   {
+    "posicao": 7,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "231",
+    "nome": "Kleber Ferreira De Sousa"
+   },
+   {
+    "posicao": 8,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "A12",
+    "nome": "Jefferson Lima Da Silva"
+   },
+   {
+    "posicao": 9,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "411",
+    "nome": "Gabriel Nascimento Silva Vidal"
+   },
+   {
+    "posicao": 10,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "513",
+    "nome": "Kleber Fernandes Ferreira"
+   },
+   {
+    "posicao": 11,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "I19",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 12,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "G11",
+    "nome": "Milena Lima Campos"
+   },
+   {
+    "posicao": 13,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "511",
+    "nome": "Rafael Paraizo Da Silva"
+   },
+   {
+    "posicao": 14,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "234",
+    "nome": "Webson Santos Dos Reis"
+   },
+   {
+    "posicao": 15,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "131",
+    "nome": "Felipe Ferreira Vieira"
+   },
+   {
+    "posicao": 16,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "512",
+    "nome": "Andreson Silva De Jesus"
+   },
+   {
+    "posicao": 17,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "P11",
+    "nome": "Isaias Menes Da Silva"
+   },
+   {
+    "posicao": 18,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "R11",
+    "nome": "Felype Alves De Sousa"
+   },
+   {
+    "posicao": 19,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "421",
+    "nome": "Rota Sem Vendedor"
+   },
+   {
+    "posicao": 20,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "132",
+    "nome": "Evelyn Santos Duarte"
+   },
+   {
+    "posicao": 21,
+    "posicao_oficial": null,
+    "premio": null,
+    "id": "133",
+    "nome": "Yasmin Marinho Ribeiro"
+   }
+  ]
+ }
+}
