@@ -34,9 +34,30 @@ def volumes_iguais(pct_por_rota: dict) -> dict:
 
 class TestFaixas(unittest.TestCase):
     def test_limites(self):
-        casos = {None: 0, 0: 0, 89.99: 0, 90: 2, 99.99: 2, 100: 3, 105: 3, 105.004: 3, 105.01: 5, 150: 5}
+        # Sem arredondar: 89,9955 não vira 90 e 99,9955 não vira 100; 105 exato já vale 5
+        casos = {None: 0, 0: 0, 89.99: 0, 89.9955: 0, 90: 2, 99.99: 2, 99.9955: 2, 100: 3,
+                 104.999: 3, 105: 5, 105.004: 5, 150: 5}
         for pct, pontos in casos.items():
             self.assertEqual(regras.pontos_da_faixa(pct), pontos, pct)
+
+
+class TestPercentualExato(unittest.TestCase):
+    def test_nao_arredonda(self):
+        self.assertEqual(calculo.bloco(200000, 179991)["pct"], 89.9955)
+        self.assertEqual(calculo.bloco(200000, 210009)["pct"], 105.0045)
+
+    def test_limite_exato_sem_ruido_de_float(self):
+        # Em float puro, 8,1 / 9,0 x 100 = 89,99999…; a conta em Decimal dá 90 exato
+        self.assertEqual(calculo.bloco(9.0, 8.1)["pct"], 90.0)
+        self.assertEqual(calculo.bloco(18.0, 18.9)["pct"], 105.0)
+        self.assertEqual(calculo.bloco(289.0, 260.1)["pct"], 90.0)
+        # somas de várias rotas também sem ruído (0,1 + 0,2 em float = 0,30000000000000004)
+        v = {"R1": {"sabores": vol(0.1, 0.1)}, "R2": {"sabores": vol(0.2, 0.2)}}
+        self.assertEqual(calculo.somar(v, ["R1", "R2"], "sabores")["pct"], 100.0)
+
+    def test_gatilho_95_sem_arredondar(self):
+        self.assertFalse(calculo.bate_volume(calculo.bloco(200000, 189991)))  # 94,9955%
+        self.assertTrue(calculo.bate_volume(calculo.bloco(200000, 190000)))   # 95% exato
 
 
 class TestCalculo(unittest.TestCase):
@@ -92,6 +113,37 @@ class TestCalculo(unittest.TestCase):
         res = self.rodar(volumes, {"202701": "parcial"}, confrontos=confronto)
         self.assertEqual(res["confrontos"][0]["liderando"], "SV.G1.1")
         self.assertEqual(self.pessoa(res, "SV.G1.1")["meses"]["202701"]["pontos_confrontos"], 0)
+
+    def test_confronto_decide_por_diferenca_menor_que_2_casas(self):
+        confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.1", "pilar": "sucos"}]
+        v = volumes_iguais({"R1": 100, "R2": 100, "R3": 100})
+        v["R1"]["sucos"], v["R2"]["sucos"] = vol(100000, 102001.5), vol(100000, 102001.5)  # 102,0015%
+        v["R3"]["sucos"] = vol(150000, 153003)                                              # 102,0020%
+        res = self.rodar({"202701": v}, confrontos=confronto)
+        self.assertEqual(res["confrontos"][0]["vencedor"], "SV.G2.1")
+        self.assertEqual(res["confrontos"][0]["criterio"], "pilar")
+
+    def test_confronto_empatado_desempata_por_refrigerantes_do_mes(self):
+        confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.1", "pilar": "sucos"}]
+        v = volumes_iguais({"R1": 100, "R2": 100, "R3": 100})
+        v["R3"]["refrigerantes"] = vol(100, 101)  # mesmo % em Sucos; SV.G2.1 com mais % de Refri
+        res = self.rodar({"202701": v}, confrontos=confronto)
+        self.assertEqual(res["confrontos"][0]["vencedor"], "SV.G2.1")
+        self.assertEqual(res["confrontos"][0]["criterio"], "refrigerantes")
+        self.assertEqual(self.pessoa(res, "SV.G2.1")["meses"]["202701"]["pontos_confrontos"], 5)
+
+    def test_confronto_empate_total(self):
+        confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.1", "pilar": "sucos"}]
+        res = self.rodar({"202701": volumes_iguais({"R1": 100, "R2": 100, "R3": 100})}, confrontos=confronto)
+        self.assertEqual(res["confrontos"][0]["situacao"], "empate")
+        self.assertIsNone(res["confrontos"][0]["vencedor"])
+
+    def test_acumulado_refri_usa_volumes_exatos(self):
+        # 4 meses com realizado 0,04 acima da meta: com 1 casa por mês viraria 0,0 e o acumulado ficaria 100%
+        meses = {m: "fechado" for m in regras.MESES_DO_INCENTIVO}
+        v = {m: {"R4": {"refrigerantes": vol(100.0, 100.04)}} for m in meses}
+        res = self.rodar(v, meses)
+        self.assertEqual(self.pessoa(res, "SV.G2.2")["acumulado"]["refrigerantes"]["pct"], 100.04)
 
     def test_confronto_entre_canais_diferentes_e_invalido(self):
         confronto = [{"mes": "202701", "desafiante": "SV.G1.1", "desafiado": "SV.G2.2", "pilar": "sucos"}]

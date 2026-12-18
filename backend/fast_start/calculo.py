@@ -11,8 +11,14 @@ Ordem das contas:
   3. confrontos: quem tiver o maior % no pilar do desafio leva +5 no mês (só com o mês fechado);
   4. gatilhos: pontos mínimos e % de Refrigerantes ≥ 95;
   5. ranking: pontos (maior primeiro), desempate pelo % de Refrigerantes.
+
+Sobre o %: a regra manda calcular SEM arredondar (a tela é que trunca em 1 casa). Por isso as somas e a divisão
+são feitas em Decimal (aritmética decimal exata), e não direto em float: em float, meta 9,0 e realizado 8,1 dariam
+89,99999…% e o 90% exato perderia a faixa. Os volumes chegam com poucas casas, então a conta em Decimal é exata e
+o % só vira float no final, para ir ao JSON (precisão de ~15 dígitos, sem arredondamento de regra).
 """
 from collections import Counter
+from decimal import Decimal
 
 from . import regras
 
@@ -24,16 +30,31 @@ def r1(x):
     return None if x is None else round(x, 1)
 
 
-def bloco(meta: float | None, realizado: float | None) -> dict:
-    """{"meta", "realizado", "pct"}; pct = None quando não há meta (não dá para medir)."""
-    pct = round(realizado / meta * 100, 2) if meta and realizado is not None else None
-    return {"meta": r1(meta), "realizado": r1(realizado), "pct": pct}
+def dec(x) -> Decimal:
+    """Número -> Decimal com o mesmo valor que aparece no dado (repr do float), sem o ruído binário."""
+    return x if isinstance(x, Decimal) else Decimal(repr(float(x)))
+
+
+def percentual(meta, realizado) -> float | None:
+    """realizado ÷ meta × 100, exato (sem arredondar). None quando não há meta."""
+    if not meta or realizado is None:
+        return None
+    return float(dec(realizado) * 100 / dec(meta))
+
+
+def bloco(meta, realizado) -> dict:
+    """{"meta", "realizado", "pct"}; pct = None quando não há meta (não dá para medir).
+    Meta e realizado saem com 1 casa (só exibição); o pct é calculado com os valores exatos."""
+    return {"meta": r1(None if meta is None else float(meta)), "realizado": r1(None if realizado is None else float(realizado)),
+            "pct": percentual(meta, realizado)}
+
+
+def somar_exato(volumes_mes: dict, rotas: list[str], pilar: str, campo: str) -> Decimal:
+    return sum((dec(volumes_mes.get(r, {}).get(pilar, {}).get(campo, 0.0)) for r in rotas), Decimal(0))
 
 
 def somar(volumes_mes: dict, rotas: list[str], pilar: str) -> dict:
-    meta = sum(volumes_mes.get(r, {}).get(pilar, {}).get("meta", 0.0) for r in rotas)
-    real = sum(volumes_mes.get(r, {}).get(pilar, {}).get("realizado", 0.0) for r in rotas)
-    return bloco(meta, real)
+    return bloco(somar_exato(volumes_mes, rotas, pilar, "meta"), somar_exato(volumes_mes, rotas, pilar, "realizado"))
 
 
 def cargo_por_canal(nivel: str, canal: str | None) -> str | None:
@@ -115,7 +136,7 @@ def calcular_mes(p: dict, mes: str, volumes_mes: dict, ajustes: dict) -> dict:
     for pid in pilares_do_cargo(p["cargo"], mes, ajustes, p["gc"]):
         if pid == "missoes":
             pct = ajustes.get("missoes", {}).get(mes, {}).get(p["id"])
-            b = {"meta": None, "realizado": None, "pct": None if pct is None else round(float(pct), 2)}
+            b = {"meta": None, "realizado": None, "pct": None if pct is None else float(pct)}
             situacao = "ok" if pct is not None else "sem_dados"
         else:
             b = somar(volumes_mes, p["rotas"], pid)
@@ -153,18 +174,26 @@ def resolver_confrontos(pessoas: dict[str, dict], ajustes: dict, situacao_mes: d
 
         pa = a["meses"][mes]["pilares"].get(pilar, {}).get("pct")
         pb = b["meses"][mes]["pilares"].get(pilar, {}).get("pct")
+        # Desempate (% do pilar exatamente igual): maior % de Refrigerantes no mês do confronto
+        ra = a["meses"][mes]["refrigerantes"]["pct"]
+        rb = b["meses"][mes]["refrigerantes"]["pct"]
+        criterio = "pilar"
         if pa is None or pb is None:
             vencedor, situacao = None, "sem_dados"
-        elif pa == pb:
-            vencedor, situacao = None, "empate"
-        else:
+        elif pa != pb:
             vencedor = a["id"] if pa > pb else b["id"]
+        elif ra is not None and rb is not None and ra != rb:
+            vencedor, criterio = (a["id"] if ra > rb else b["id"]), "refrigerantes"
+        else:
+            vencedor, situacao = None, "empate"
+        if vencedor:
             situacao = "encerrado" if situacao_mes[mes] == "fechado" else "em_andamento"
         if vencedor and situacao == "encerrado":
             pessoas[vencedor]["meses"][mes]["pontos_confrontos"] += regras.PONTOS_CONFRONTO
         resultados.append({"mes": mes, "nivel": a["nivel"], "pilar": pilar,
-                           "desafiante": {"id": a["id"], "nome": a["nome"], "pct": pa},
-                           "desafiado": {"id": b["id"], "nome": b["nome"], "pct": pb},
+                           "desafiante": {"id": a["id"], "nome": a["nome"], "pct": pa, "refrigerantes_pct": ra},
+                           "desafiado": {"id": b["id"], "nome": b["nome"], "pct": pb, "refrigerantes_pct": rb},
+                           "criterio": criterio if vencedor else None,
                            "vencedor": vencedor if situacao == "encerrado" else None,
                            "liderando": vencedor if situacao == "em_andamento" else None,
                            "pontos": regras.PONTOS_CONFRONTO if situacao == "encerrado" else 0,
@@ -207,7 +236,8 @@ def volumes_por_nivel(estrutura: list[dict], volumes: dict, meses: list[str], me
             for campo in ("meta_dia", "hoje"):
                 b[campo] = r1(sum(volumes[m].get(r, {}).get(k, {}).get(campo, 0.0) for r in rotas))
             # % do mês em andamento = (realizado + pedidos de hoje) / meta do mês, como no painel do Q4
-            b["pct"] = bloco(b["meta"], (b["realizado"] or 0) + b["hoje"])["pct"]
+            b["pct"] = percentual(somar_exato(volumes[m], rotas, k, "meta"),
+                                  somar_exato(volumes[m], rotas, k, "realizado") + somar_exato(volumes[m], rotas, k, "hoje"))
         return b
 
     def meses_de(rotas: list[str]) -> dict:
@@ -251,8 +281,10 @@ def calcular(estrutura: list[dict], volumes: dict, ajustes: dict, situacao_mes: 
                 x["gatilho_volume"] = bate_volume(x["refrigerantes"])
                 x["elegivel"] = x["gatilho_pontos"] and x["gatilho_volume"]
         if p["nivel"] in ("gc", "sv"):
-            refri = bloco(sum(p["meses"][m]["refrigerantes"]["meta"] or 0 for m in meses),
-                          sum(p["meses"][m]["refrigerantes"]["realizado"] or 0 for m in meses))
+            # acumulado com os volumes exatos de cada mês (não a soma dos valores já com 1 casa)
+            rid = regras.REFRIGERANTES["id"]
+            refri = bloco(sum((somar_exato(volumes.get(m, {}), p["rotas"], rid, "meta") for m in meses), Decimal(0)),
+                          sum((somar_exato(volumes.get(m, {}), p["rotas"], rid, "realizado") for m in meses), Decimal(0)))
             pts = None if not p["cargo"] else sum(p["meses"][m]["pontos"] for m in meses)
             acum = {"pontos": pts, "refrigerantes": refri}
             if p["cargo"]:
