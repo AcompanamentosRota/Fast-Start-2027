@@ -109,19 +109,19 @@ A ordem é por pontos, do maior para o menor. O desempate é pelo maior % de Ref
 
 ```json
 { "mes": "202701", "nivel": "sv", "pilar": "sucos",
-  "desafiante": { "id": "SV.G1.1", "nome": "...", "pct": 101.2, "refrigerantes_realizado": 504804.2 },
-  "desafiado":  { "id": "SV.PA.4", "nome": "...", "pct": 97.5, "refrigerantes_realizado": 487120.0 },
+  "desafiante": { "id": "SV.G1.1", "nome": "...", "pct": 101.2, "refrigerantes_pct": 98.4 },
+  "desafiado":  { "id": "SV.PA.4", "nome": "...", "pct": 97.5, "refrigerantes_pct": 96.1 },
   "criterio": "pilar", "vencedor": "SV.G1.1", "liderando": null, "pontos": 5, "situacao": "encerrado" }
 ```
 
-Vence quem tiver o maior `pct` (exato) no pilar do desafio. Se o `pct` for exatamente igual, vence o maior **volume**
-realizado de Refrigerantes no mês do confronto (`refrigerantes_realizado`, volume absoluto, não o %); nesse caso `criterio` = `"refrigerantes"`. Sem vencedor
+Vence quem tiver o maior `pct` (exato) no pilar do desafio. Se o `pct` for exatamente igual, vence o maior % de
+Refrigerantes do mês do confronto (`refrigerantes_pct`); nesse caso `criterio` = `"refrigerantes"`. Sem vencedor
 (empate ou sem dados), `criterio` é `null`.
 
 `situacao` pode ser:
 - `encerrado`: mês fechado, o vencedor levou +5;
 - `em_andamento`: mês atual, `liderando` mostra quem está na frente e os pontos ainda não contam;
-- `empate`: mesmo % no pilar e mesmo volume de Refrigerantes no mês;
+- `empate`: mesmo % no pilar e mesmo % de Refrigerantes no mês;
 - `sem_dados`;
 - `invalido`: o `motivo` explica.
 

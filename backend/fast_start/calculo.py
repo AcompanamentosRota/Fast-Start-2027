@@ -149,8 +149,7 @@ def calcular_mes(p: dict, mes: str, volumes_mes: dict, ajustes: dict) -> dict:
 
 
 # ------------------------------------------------------------------ confrontos
-def resolver_confrontos(pessoas: dict[str, dict], ajustes: dict, situacao_mes: dict[str, str],
-                        volumes: dict) -> tuple[list, list]:
+def resolver_confrontos(pessoas: dict[str, dict], ajustes: dict, situacao_mes: dict[str, str]) -> tuple[list, list]:
     """Valida cada confronto, decide o vencedor e soma +5 no mês do vencedor (só com o mês fechado)."""
     resultados, avisos = [], []
     for i, c in enumerate(ajustes.get("confrontos", []), 1):
@@ -175,17 +174,15 @@ def resolver_confrontos(pessoas: dict[str, dict], ajustes: dict, situacao_mes: d
 
         pa = a["meses"][mes]["pilares"].get(pilar, {}).get("pct")
         pb = b["meses"][mes]["pilares"].get(pilar, {}).get("pct")
-        # Desempate (% do pilar exatamente igual): maior VOLUME realizado de Refrigerantes no mês do confronto
-        # (volume absoluto, exato; não é o %)
-        rid = regras.REFRIGERANTES["id"]
-        ra = somar_exato(volumes.get(mes, {}), a["rotas"], rid, "realizado")
-        rb = somar_exato(volumes.get(mes, {}), b["rotas"], rid, "realizado")
+        # Desempate (% do pilar exatamente igual): maior % de Refrigerantes no mês do confronto
+        ra = a["meses"][mes]["refrigerantes"]["pct"]
+        rb = b["meses"][mes]["refrigerantes"]["pct"]
         criterio = "pilar"
         if pa is None or pb is None:
             vencedor, situacao = None, "sem_dados"
         elif pa != pb:
             vencedor = a["id"] if pa > pb else b["id"]
-        elif ra != rb:
+        elif ra is not None and rb is not None and ra != rb:
             vencedor, criterio = (a["id"] if ra > rb else b["id"]), "refrigerantes"
         else:
             vencedor, situacao = None, "empate"
@@ -194,8 +191,8 @@ def resolver_confrontos(pessoas: dict[str, dict], ajustes: dict, situacao_mes: d
         if vencedor and situacao == "encerrado":
             pessoas[vencedor]["meses"][mes]["pontos_confrontos"] += regras.PONTOS_CONFRONTO
         resultados.append({"mes": mes, "nivel": a["nivel"], "pilar": pilar,
-                           "desafiante": {"id": a["id"], "nome": a["nome"], "pct": pa, "refrigerantes_realizado": float(ra)},
-                           "desafiado": {"id": b["id"], "nome": b["nome"], "pct": pb, "refrigerantes_realizado": float(rb)},
+                           "desafiante": {"id": a["id"], "nome": a["nome"], "pct": pa, "refrigerantes_pct": ra},
+                           "desafiado": {"id": b["id"], "nome": b["nome"], "pct": pb, "refrigerantes_pct": rb},
                            "criterio": criterio if vencedor else None,
                            "vencedor": vencedor if situacao == "encerrado" else None,
                            "liderando": vencedor if situacao == "em_andamento" else None,
@@ -271,7 +268,7 @@ def calcular(estrutura: list[dict], volumes: dict, ajustes: dict, situacao_mes: 
     for p in lista:
         p["meses"] = {m: calcular_mes(p, m, volumes.get(m, {}), ajustes) for m in meses}
     pessoas = {p["id"]: p for p in lista}
-    confrontos, av = resolver_confrontos(pessoas, ajustes, situacao_mes, volumes)
+    confrontos, av = resolver_confrontos(pessoas, ajustes, situacao_mes)
     avisos += av
 
     for p in lista:
