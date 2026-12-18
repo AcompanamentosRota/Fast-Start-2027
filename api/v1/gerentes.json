@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T13:18:48-03:00",
+ "atualizado_em": "2026-12-18T14:15:26-03:00",
  "itens": [
   {
    "id": "G1",
@@ -9,53 +9,6 @@
    "sv": null,
    "gc": "G1",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 125331.4,
-       "realizado": 113758.5,
-       "pct": 90.77,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 72730.4,
-       "realizado": 64012.4,
-       "pct": 88.01,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 17589.5,
-       "realizado": 9724.4,
-       "pct": 55.29,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 3182.2,
-       "realizado": 3058.1,
-       "pct": 96.1,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 4586.6,
-       "realizado": 5477.2,
-       "pct": 119.42,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 495000.0,
-      "realizado": 504804.2,
-      "pct": 101.98
-     },
-     "pontos_pilares": 9,
-     "pontos_confrontos": 0,
-     "pontos": 9
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -105,11 +58,11 @@
     }
    },
    "acumulado": {
-    "pontos": 14,
+    "pontos": 5,
     "refrigerantes": {
-     "meta": 1095000.0,
-     "realizado": 656223.6,
-     "pct": 59.93
+     "meta": 600000.0,
+     "realizado": 151419.4,
+     "pct": 25.24
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -117,7 +70,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 9,
+    "posicao": 5,
     "posicao_oficial": null,
     "premio": null
    },
@@ -136,53 +89,6 @@
    "sv": null,
    "gc": "G2",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 99340.8,
-       "realizado": 109317.0,
-       "pct": 110.04,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 71996.8,
-       "realizado": 64690.3,
-       "pct": 89.85,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 19974.5,
-       "realizado": 18904.9,
-       "pct": 94.65,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 4138.5,
-       "realizado": 5668.9,
-       "pct": 136.98,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 5303.9,
-       "realizado": 7793.2,
-       "pct": 146.93,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 420000.0,
-      "realizado": 426094.1,
-      "pct": 101.45
-     },
-     "pontos_pilares": 17,
-     "pontos_confrontos": 0,
-     "pontos": 17
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -232,11 +138,11 @@
     }
    },
    "acumulado": {
-    "pontos": 24,
+    "pontos": 7,
     "refrigerantes": {
-     "meta": 980000.0,
-     "realizado": 693590.0,
-     "pct": 70.77
+     "meta": 560000.0,
+     "realizado": 267495.9,
+     "pct": 47.77
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -263,53 +169,6 @@
    "sv": null,
    "gc": "G3",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 25636.3,
-       "realizado": 23453.0,
-       "pct": 91.48,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 27757.4,
-       "realizado": 24692.3,
-       "pct": 88.96,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 6670.2,
-       "realizado": 4594.7,
-       "pct": 68.88,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 1904.4,
-       "realizado": 2058.0,
-       "pct": 108.06,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 2113.3,
-       "realizado": 2269.5,
-       "pct": 107.39,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 187000.0,
-      "realizado": 178574.7,
-      "pct": 95.49
-     },
-     "pontos_pilares": 12,
-     "pontos_confrontos": 0,
-     "pontos": 12
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -359,11 +218,11 @@
     }
    },
    "acumulado": {
-    "pontos": 17,
+    "pontos": 5,
     "refrigerantes": {
-     "meta": 402000.0,
-     "realizado": 307461.0,
-     "pct": 76.48
+     "meta": 215000.0,
+     "realizado": 128886.3,
+     "pct": 59.95
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -371,7 +230,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 4,
+    "posicao": 2,
     "posicao_oficial": null,
     "premio": null
    },
@@ -389,53 +248,6 @@
    "sv": null,
    "gc": "AP",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 92288.5,
-       "realizado": 92226.5,
-       "pct": 99.93,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 92366.8,
-       "realizado": 82288.5,
-       "pct": 89.09,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 16631.8,
-       "realizado": 13051.0,
-       "pct": 78.47,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 2211.9,
-       "realizado": 2566.8,
-       "pct": 116.05,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 4753.4,
-       "realizado": 4221.9,
-       "pct": 88.82,
-       "pontos": 0,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 288000.0,
-      "realizado": 293173.0,
-      "pct": 101.8
-     },
-     "pontos_pilares": 7,
-     "pontos_confrontos": 0,
-     "pontos": 7
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -485,11 +297,11 @@
     }
    },
    "acumulado": {
-    "pontos": 7,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 653000.0,
-     "realizado": 512996.8,
-     "pct": 78.56
+     "meta": 365000.0,
+     "realizado": 219823.8,
+     "pct": 60.23
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -497,7 +309,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 10,
+    "posicao": 7,
     "posicao_oficial": null,
     "premio": null
    },
@@ -515,53 +327,6 @@
    "sv": null,
    "gc": "AN",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 93730.6,
-       "realizado": 92391.4,
-       "pct": 98.57,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 69740.1,
-       "realizado": 61015.0,
-       "pct": 87.49,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 24781.1,
-       "realizado": 13719.2,
-       "pct": 55.36,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 3257.7,
-       "realizado": 3228.2,
-       "pct": 99.09,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 7437.9,
-       "realizado": 9774.9,
-       "pct": 131.42,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 306800.0,
-      "realizado": 282590.4,
-      "pct": 92.11
-     },
-     "pontos_pilares": 9,
-     "pontos_confrontos": 0,
-     "pontos": 9
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -611,11 +376,11 @@
     }
    },
    "acumulado": {
-    "pontos": 14,
+    "pontos": 5,
     "refrigerantes": {
-     "meta": 678800.0,
-     "realizado": 427349.0,
-     "pct": 62.96
+     "meta": 372000.0,
+     "realizado": 144758.6,
+     "pct": 38.91
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -623,7 +388,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 8,
+    "posicao": 4,
     "posicao_oficial": null,
     "premio": null
    },
@@ -642,53 +407,6 @@
    "sv": null,
    "gc": "AT",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 97217.2,
-       "realizado": 133323.7,
-       "pct": 137.14,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "refri_single": {
-       "meta": 408885.7,
-       "realizado": 397823.3,
-       "pct": 97.29,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 12311.4,
-       "realizado": 15664.7,
-       "pct": 127.24,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 3596.7,
-       "realizado": 5077.4,
-       "pct": 141.17,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 10558.8,
-       "realizado": 13739.3,
-       "pct": 130.12,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 2278000.0,
-      "realizado": 2268711.4,
-      "pct": 99.59
-     },
-     "pontos_pilares": 22,
-     "pontos_confrontos": 0,
-     "pontos": 22
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -738,11 +456,11 @@
     }
    },
    "acumulado": {
-    "pontos": 22,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 4988000.0,
-     "realizado": 2599356.9,
-     "pct": 52.11
+     "meta": 2710000.0,
+     "realizado": 330645.5,
+     "pct": 12.2
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -750,7 +468,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 3,
+    "posicao": 12,
     "posicao_oficial": null,
     "premio": null
    },
@@ -768,53 +486,6 @@
    "sv": null,
    "gc": "RV",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 56383.5,
-       "realizado": 60308.7,
-       "pct": 106.96,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 36029.8,
-       "realizado": 35408.5,
-       "pct": 98.28,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 21219.4,
-       "realizado": 17571.9,
-       "pct": 82.81,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 2068.7,
-       "realizado": 3411.6,
-       "pct": 164.91,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 3526.9,
-       "realizado": 3538.2,
-       "pct": 100.32,
-       "pontos": 3,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 325000.0,
-      "realizado": 334767.3,
-      "pct": 103.01
-     },
-     "pontos_pilares": 15,
-     "pontos_confrontos": 0,
-     "pontos": 15
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -864,11 +535,11 @@
     }
    },
    "acumulado": {
-    "pontos": 15,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 725000.0,
-     "realizado": 441871.8,
-     "pct": 60.95
+     "meta": 400000.0,
+     "realizado": 107104.5,
+     "pct": 26.78
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -876,7 +547,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 6,
+    "posicao": 11,
     "posicao_oficial": null,
     "premio": null
    },
@@ -894,53 +565,6 @@
    "sv": null,
    "gc": "SL",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 27953.4,
-       "realizado": 31136.9,
-       "pct": 111.39,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 30916.6,
-       "realizado": 27933.9,
-       "pct": 90.35,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 12418.3,
-       "realizado": 9388.2,
-       "pct": 75.6,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 1104.5,
-       "realizado": 1411.4,
-       "pct": 127.79,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 1752.5,
-       "realizado": 1624.7,
-       "pct": 92.7,
-       "pontos": 2,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 148000.0,
-      "realizado": 148833.4,
-      "pct": 100.56
-     },
-     "pontos_pilares": 14,
-     "pontos_confrontos": 0,
-     "pontos": 14
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -990,11 +614,11 @@
     }
    },
    "acumulado": {
-    "pontos": 14,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 318000.0,
-     "realizado": 217097.9,
-     "pct": 68.27
+     "meta": 170000.0,
+     "realizado": 68264.5,
+     "pct": 40.16
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -1002,7 +626,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 7,
+    "posicao": 10,
     "posicao_oficial": null,
     "premio": null
    },
@@ -1020,53 +644,6 @@
    "sv": null,
    "gc": "IT_MO",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 65148.8,
-       "realizado": 82560.0,
-       "pct": 126.73,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 53054.0,
-       "realizado": 53078.0,
-       "pct": 100.05,
-       "pontos": 3,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 27036.7,
-       "realizado": 21780.4,
-       "pct": 80.56,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 2545.7,
-       "realizado": 3250.0,
-       "pct": 127.66,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 4410.6,
-       "realizado": 5777.7,
-       "pct": 131.0,
-       "pontos": 5,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 316200.0,
-      "realizado": 329853.6,
-      "pct": 104.32
-     },
-     "pontos_pilares": 18,
-     "pontos_confrontos": 0,
-     "pontos": 18
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -1116,11 +693,11 @@
     }
    },
    "acumulado": {
-    "pontos": 23,
+    "pontos": 5,
     "refrigerantes": {
-     "meta": 746200.0,
-     "realizado": 518546.2,
-     "pct": 69.49
+     "meta": 430000.0,
+     "realizado": 188692.6,
+     "pct": 43.88
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -1128,7 +705,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 2,
+    "posicao": 3,
     "posicao_oficial": null,
     "premio": null
    },
@@ -1149,53 +726,6 @@
    "sv": null,
    "gc": "PA_DI",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 128046.6,
-       "realizado": 140384.5,
-       "pct": 109.64,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 21867.0,
-       "realizado": 23624.1,
-       "pct": 108.04,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 28763.0,
-       "realizado": 25684.1,
-       "pct": 89.3,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 4218.6,
-       "realizado": 5453.7,
-       "pct": 129.28,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 6869.3,
-       "realizado": 5863.5,
-       "pct": 85.36,
-       "pontos": 0,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 543000.0,
-      "realizado": 566612.4,
-      "pct": 104.35
-     },
-     "pontos_pilares": 15,
-     "pontos_confrontos": 0,
-     "pontos": 15
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -1245,11 +775,11 @@
     }
    },
    "acumulado": {
-    "pontos": 15,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 1163000.0,
-     "realizado": 964353.4,
-     "pct": 82.92
+     "meta": 620000.0,
+     "realizado": 397741.0,
+     "pct": 64.15
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -1257,7 +787,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 5,
+    "posicao": 6,
     "posicao_oficial": null,
     "premio": null
    },
@@ -1277,53 +807,6 @@
    "sv": null,
    "gc": "UR_RI",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 70559.3,
-       "realizado": 69341.4,
-       "pct": 98.27,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 61972.6,
-       "realizado": 54142.7,
-       "pct": 87.37,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 29771.5,
-       "realizado": 21422.8,
-       "pct": 71.96,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 4311.6,
-       "realizado": 4352.4,
-       "pct": 100.94,
-       "pontos": 3,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 4997.0,
-       "realizado": 3074.0,
-       "pct": 61.52,
-       "pontos": 0,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 360000.0,
-      "realizado": 378182.8,
-      "pct": 105.05
-     },
-     "pontos_pilares": 5,
-     "pontos_confrontos": 0,
-     "pontos": 5
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -1373,11 +856,11 @@
     }
    },
    "acumulado": {
-    "pontos": 5,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 777000.0,
-     "realizado": 604672.4,
-     "pct": 77.82
+     "meta": 417000.0,
+     "realizado": 226489.6,
+     "pct": 54.31
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -1385,7 +868,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 12,
+    "posicao": 8,
     "posicao_oficial": null,
     "premio": null
    },
@@ -1406,53 +889,6 @@
    "sv": null,
    "gc": "GU_PO",
    "meses": {
-    "202611": {
-     "pilares": {
-      "sabores": {
-       "meta": 68943.1,
-       "realizado": 67329.7,
-       "pct": 97.66,
-       "pontos": 2,
-       "situacao": "ok"
-      },
-      "retornaveis": {
-       "meta": 25262.4,
-       "realizado": 21582.3,
-       "pct": 85.43,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "sucos": {
-       "meta": 24332.5,
-       "realizado": 17777.6,
-       "pct": 73.06,
-       "pontos": 0,
-       "situacao": "ok"
-      },
-      "powerade": {
-       "meta": 2459.4,
-       "realizado": 2641.0,
-       "pct": 107.39,
-       "pontos": 5,
-       "situacao": "ok"
-      },
-      "aperitivos": {
-       "meta": 3667.0,
-       "realizado": 2635.8,
-       "pct": 71.88,
-       "pontos": 0,
-       "situacao": "ok"
-      }
-     },
-     "refrigerantes": {
-      "meta": 283000.0,
-      "realizado": 267170.2,
-      "pct": 94.41
-     },
-     "pontos_pilares": 7,
-     "pontos_confrontos": 0,
-     "pontos": 7
-    },
     "202612": {
      "pilares": {
       "sabores": {
@@ -1502,11 +938,11 @@
     }
    },
    "acumulado": {
-    "pontos": 7,
+    "pontos": 0,
     "refrigerantes": {
-     "meta": 614000.0,
-     "realizado": 442500.8,
-     "pct": 72.07
+     "meta": 331000.0,
+     "realizado": 175330.6,
+     "pct": 52.97
     },
     "gatilho_pontos": false,
     "gatilho_volume": false,
@@ -1514,7 +950,7 @@
     "acompanhante": false
    },
    "ranking": {
-    "posicao": 11,
+    "posicao": 9,
     "posicao_oficial": null,
     "premio": null
    },

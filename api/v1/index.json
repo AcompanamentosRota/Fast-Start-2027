@@ -1,16 +1,11 @@
 {
- "atualizado_em": "2026-12-18T13:18:48-03:00",
+ "atualizado_em": "2026-12-18T14:15:26-03:00",
  "incentivo": "Fast Start 2027",
  "periodo": {
   "inicio": "202701",
   "fim": "202704"
  },
  "meses": [
-  {
-   "anomes": "202611",
-   "rotulo": "Nov/26",
-   "situacao": "fechado"
-  },
   {
    "anomes": "202612",
    "rotulo": "Dez/26",
