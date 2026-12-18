@@ -72,7 +72,11 @@ volume, mas sem pontos e fora do ranking. O motivo vem em `index.json → avisos
 }
 ```
 
-- **`pct`**: realizado ÷ meta × 100, com 2 casas. Vale `null` quando não há meta.
+- **`pct`**: realizado ÷ meta × 100, **sem arredondar** (valor exato, ex.: `89.9955`). Vale `null` quando não há meta.
+  - Pontos, gatilho de 95%, confrontos e desempates usam esse valor exato.
+  - A tela mostra o % **truncado em 1 casa** (corta, não arredonda): `89.9955` aparece como 89,9% e não pontua.
+  - Faixas: abaixo de 90% = 0; ≥ 90% = 2; ≥ 100% = 3; ≥ 105% = 5 (`index.json → faixas`, `a_partir_de_pct` inclusive).
+- **`meta`** e **`realizado`**: com 1 casa, só para exibição; o `pct` é calculado com os volumes sem arredondar.
 - **`situacao` do pilar**:
   - `ok`;
   - `sem_meta`: a rota não tem meta no pilar, então não pontua;
@@ -105,15 +109,19 @@ A ordem é por pontos, do maior para o menor. O desempate é pelo maior % de Ref
 
 ```json
 { "mes": "202701", "nivel": "sv", "pilar": "sucos",
-  "desafiante": { "id": "SV.G1.1", "nome": "...", "pct": 101.2 },
-  "desafiado":  { "id": "SV.PA.4", "nome": "...", "pct": 97.5 },
-  "vencedor": "SV.G1.1", "liderando": null, "pontos": 5, "situacao": "encerrado" }
+  "desafiante": { "id": "SV.G1.1", "nome": "...", "pct": 101.2, "refrigerantes_pct": 98.4 },
+  "desafiado":  { "id": "SV.PA.4", "nome": "...", "pct": 97.5, "refrigerantes_pct": 96.1 },
+  "criterio": "pilar", "vencedor": "SV.G1.1", "liderando": null, "pontos": 5, "situacao": "encerrado" }
 ```
+
+Vence quem tiver o maior `pct` (exato) no pilar do desafio. Se o `pct` for exatamente igual, vence o maior % de
+Refrigerantes do mês do confronto (`refrigerantes_pct`); nesse caso `criterio` = `"refrigerantes"`. Sem vencedor
+(empate ou sem dados), `criterio` é `null`.
 
 `situacao` pode ser:
 - `encerrado`: mês fechado, o vencedor levou +5;
 - `em_andamento`: mês atual, `liderando` mostra quem está na frente e os pontos ainda não contam;
-- `empate`;
+- `empate`: mesmo % no pilar e mesmo % de Refrigerantes no mês;
 - `sem_dados`;
 - `invalido`: o `motivo` explica.
 

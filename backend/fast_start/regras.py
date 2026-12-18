@@ -56,11 +56,13 @@ GC_TROCA_PILAR = {"AT": {"retornaveis": "refri_single"}}
 # a troca do mês fica em config/pilares.json e substitui a lista acima só naquele mês.
 
 # ------------------------------------------------------------------ pontuação
-# % sobre a meta do mês (TT mês), com 2 casas: abaixo de 90 = 0; 90 a 99,99 = 2; 100 a 105 = 3; acima de 105 = 5
-FAIXAS = [  # (a partir de %, pontos), da maior para a menor
-    (105.01, 5),
-    (100.00, 3),
-    (90.00, 2),
+# % sobre a meta do mês (TT mês), SEM arredondar: abaixo de 90 = 0; de 90 até antes de 100 = 2;
+# de 100 até antes de 105 = 3; 105 ou mais = 5. Ex.: 89,999% vale 0 e 104,999% vale 3.
+# A tela mostra o % truncado em 1 casa, mas a conta usa o valor exato.
+FAIXAS = [  # (a partir de %, inclusive; pontos), da maior para a menor
+    (105.0, 5),
+    (100.0, 3),
+    (90.0, 2),
 ]
 PONTOS_CONFRONTO = 5  # quem vence o confronto leva +5 pontos no mês
 
@@ -91,10 +93,9 @@ PREMIOS = {
 
 
 def pontos_da_faixa(pct: float | None) -> int:
-    """% do pilar -> pontos. Sem % (sem meta ou sem dado) não pontua."""
+    """% do pilar (exato, sem arredondar) -> pontos. Sem % (sem meta ou sem dado) não pontua."""
     if pct is None:
         return 0
-    pct = round(pct, 2)
     for minimo, pontos in FAIXAS:
         if pct >= minimo:
             return pontos

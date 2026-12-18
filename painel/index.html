@@ -144,12 +144,14 @@ const NIVEIS = [["empresa","Total empresa"],["gerencias","Gerência"],["supervis
 
 // ---------- formatação ----------
 const nf1 = new Intl.NumberFormat("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1});
-const nf2 = new Intl.NumberFormat("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const vol = v => v == null ? '<span class="vazio">—</span>' : nf1.format(v);
 const classe = p => p == null ? "" : p >= 100 ? "ok" : p >= 90 ? "at" : "er";
-const pct = p => p == null ? '<span class="vazio">—</span>' : `<span class="pct ${classe(p)}">${nf2.format(p)}%</span>`;
-const calcPct = (meta, real) => meta ? Math.round(real / meta * 10000) / 100 : null;
+// % truncado em 1 casa, sem arredondar (regra do incentivo): 89,99% aparece 89,9% e não 90,0%.
+// Corta pelo texto (toFixed(12)) para não errar por causa da representação binária (ex.: 100,3 * 10 = 1002,999…).
+const trunc1 = p => { const s = Math.abs(p).toFixed(12); return (p < 0 ? -1 : 1) * Number(s.slice(0, s.indexOf(".") + 2)); };
+const pct = p => p == null ? '<span class="vazio">—</span>' : `<span class="pct ${classe(p)}">${nf1.format(trunc1(p))}%</span>`;
+const calcPct = (meta, real) => meta ? real / meta * 100 : null;
 const mesInfo = m => S.idx.meses.find(x => x.anomes === m) || {};
 const dataHora = iso => { const d = new Date(iso); return isNaN(d) ? iso : d.toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short"}); };
 const produtos = () => S.idx.produtos_volume;
